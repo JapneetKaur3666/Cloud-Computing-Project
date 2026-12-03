@@ -1,0 +1,1440 @@
+order_id,date,product,category,region,quantity,unit_price
+D0001,2025-01-01,USB cable,Electronics,South,4,249
+D0001,2025-01-01,Desk tray,Office,South,1,349
+D0001,2025-01-01,Pen set,Stationery,South,1,199
+D0002,2025-01-01,Pen set,Stationery,West,2,199
+D0003,2025-01-02,Notebook,Stationery,South,2,149
+D0003,2025-01-02,Reading lamp,Lighting,South,1,899
+D0003,2025-01-02,Book stand,Office,South,1,449
+D0004,2025-01-02,USB cable,Electronics,South,3,249
+D0004,2025-01-02,Book stand,Office,South,2,449
+D0005,2025-01-03,Notebook,Stationery,East,3,149
+D0006,2025-01-03,Reading lamp,Lighting,West,1,899
+D0006,2025-01-03,Pen set,Stationery,West,3,199
+D0007,2025-01-04,Notebook,Stationery,East,4,149
+D0007,2025-01-04,Desk tray,Office,East,2,349
+D0007,2025-01-04,Book stand,Office,East,1,449
+D0008,2025-01-04,Desk tray,Office,West,1,349
+D0008,2025-01-04,Notebook,Stationery,West,3,149
+D0008,2025-01-04,USB cable,Electronics,West,1,249
+D0009,2025-01-05,Desk tray,Office,West,2,349
+D0009,2025-01-05,Reading lamp,Lighting,West,1,899
+D0010,2025-01-05,Desk tray,Office,West,2,349
+D0010,2025-01-05,Reading lamp,Lighting,West,1,899
+D0010,2025-01-05,Book stand,Office,West,1,449
+D0011,2025-01-06,USB cable,Electronics,West,3,249
+D0011,2025-01-06,Book stand,Office,West,1,449
+D0012,2025-01-06,Pen set,Stationery,East,1,199
+D0012,2025-01-06,Reading lamp,Lighting,East,2,899
+D0013,2025-01-07,Book stand,Office,West,3,449
+D0014,2025-01-07,Book stand,Office,East,2,449
+D0014,2025-01-07,Reading lamp,Lighting,East,4,899
+D0015,2025-01-08,Desk tray,Office,North,3,349
+D0016,2025-01-08,Pen set,Stationery,West,2,199
+D0016,2025-01-08,USB cable,Electronics,West,3,249
+D0016,2025-01-08,Desk tray,Office,West,3,349
+D0017,2025-01-09,Reading lamp,Lighting,West,1,899
+D0017,2025-01-09,Pen set,Stationery,West,1,199
+D0018,2025-01-09,USB cable,Electronics,North,2,249
+D0018,2025-01-09,Book stand,Office,North,4,449
+D0019,2025-01-10,Notebook,Stationery,West,3,149
+D0019,2025-01-10,USB cable,Electronics,West,3,249
+D0019,2025-01-10,Book stand,Office,West,4,449
+D0020,2025-01-10,USB cable,Electronics,West,3,249
+D0020,2025-01-10,Desk tray,Office,West,1,349
+D0021,2025-01-11,Reading lamp,Lighting,South,4,899
+D0021,2025-01-11,Book stand,Office,South,1,449
+D0022,2025-01-11,USB cable,Electronics,West,3,249
+D0022,2025-01-11,Desk tray,Office,West,3,349
+D0023,2025-01-12,Desk tray,Office,West,2,349
+D0024,2025-01-12,Book stand,Office,North,2,449
+D0025,2025-01-13,Pen set,Stationery,South,1,199
+D0025,2025-01-13,Notebook,Stationery,South,1,149
+D0026,2025-01-13,Pen set,Stationery,South,4,199
+D0027,2025-01-14,Pen set,Stationery,North,2,199
+D0027,2025-01-14,USB cable,Electronics,North,4,249
+D0028,2025-01-14,USB cable,Electronics,West,1,249
+D0028,2025-01-14,Desk tray,Office,West,2,349
+D0029,2025-01-15,Notebook,Stationery,West,1,149
+D0030,2025-01-15,Notebook,Stationery,West,3,149
+D0031,2025-01-16,Pen set,Stationery,West,4,199
+D0031,2025-01-16,Notebook,Stationery,West,2,149
+D0032,2025-01-16,Pen set,Stationery,East,2,199
+D0032,2025-01-16,Desk tray,Office,East,1,349
+D0033,2025-01-17,Desk tray,Office,West,3,349
+D0034,2025-01-17,Notebook,Stationery,East,1,149
+D0035,2025-01-18,Reading lamp,Lighting,East,2,899
+D0035,2025-01-18,Pen set,Stationery,East,1,199
+D0035,2025-01-18,USB cable,Electronics,East,3,249
+D0036,2025-01-18,USB cable,Electronics,North,3,249
+D0036,2025-01-18,Notebook,Stationery,North,4,149
+D0037,2025-01-19,Book stand,Office,West,2,449
+D0037,2025-01-19,Notebook,Stationery,West,4,149
+D0038,2025-01-19,Notebook,Stationery,East,2,149
+D0038,2025-01-19,Reading lamp,Lighting,East,2,899
+D0039,2025-01-20,Book stand,Office,North,4,449
+D0039,2025-01-20,USB cable,Electronics,North,4,249
+D0039,2025-01-20,Notebook,Stationery,North,3,149
+D0040,2025-01-20,Pen set,Stationery,North,1,199
+D0040,2025-01-20,USB cable,Electronics,North,3,249
+D0041,2025-01-21,Book stand,Office,South,1,449
+D0042,2025-01-21,Book stand,Office,East,2,449
+D0042,2025-01-21,Desk tray,Office,East,2,349
+D0043,2025-01-22,Reading lamp,Lighting,South,3,899
+D0044,2025-01-22,Notebook,Stationery,South,1,149
+D0044,2025-01-22,Book stand,Office,South,3,449
+D0045,2025-01-23,Desk tray,Office,South,4,349
+D0046,2025-01-23,Desk tray,Office,East,2,349
+D0046,2025-01-23,Reading lamp,Lighting,East,2,899
+D0047,2025-01-24,Book stand,Office,South,4,449
+D0047,2025-01-24,Notebook,Stationery,South,2,149
+D0048,2025-01-24,USB cable,Electronics,South,4,249
+D0049,2025-01-25,Book stand,Office,South,3,449
+D0049,2025-01-25,Reading lamp,Lighting,South,2,899
+D0049,2025-01-25,Notebook,Stationery,South,2,149
+D0050,2025-01-25,Book stand,Office,North,4,449
+D0050,2025-01-25,Reading lamp,Lighting,North,3,899
+D0050,2025-01-25,Desk tray,Office,North,3,349
+D0051,2025-01-26,Reading lamp,Lighting,West,2,899
+D0052,2025-01-26,Pen set,Stationery,East,4,199
+D0053,2025-01-27,Reading lamp,Lighting,North,2,899
+D0053,2025-01-27,USB cable,Electronics,North,1,249
+D0054,2025-01-27,USB cable,Electronics,North,3,249
+D0055,2025-01-28,Desk tray,Office,West,4,349
+D0056,2025-01-28,Reading lamp,Lighting,East,4,899
+D0057,2025-01-29,Pen set,Stationery,South,4,199
+D0057,2025-01-29,Book stand,Office,South,4,449
+D0057,2025-01-29,USB cable,Electronics,South,1,249
+D0058,2025-01-29,Notebook,Stationery,South,2,149
+D0059,2025-01-30,Desk tray,Office,North,4,349
+D0060,2025-01-30,USB cable,Electronics,North,3,249
+D0060,2025-01-30,Book stand,Office,North,3,449
+D0061,2025-01-31,Pen set,Stationery,West,3,199
+D0061,2025-01-31,Reading lamp,Lighting,West,3,899
+D0061,2025-01-31,USB cable,Electronics,West,3,249
+D0062,2025-01-31,Pen set,Stationery,South,4,199
+D0062,2025-01-31,Desk tray,Office,South,3,349
+D0062,2025-01-31,Reading lamp,Lighting,South,4,899
+D0063,2025-02-01,Notebook,Stationery,North,3,149
+D0063,2025-02-01,Desk tray,Office,North,4,349
+D0063,2025-02-01,Reading lamp,Lighting,North,3,899
+D0064,2025-02-01,Pen set,Stationery,South,3,199
+D0065,2025-02-02,USB cable,Electronics,North,2,249
+D0065,2025-02-02,Reading lamp,Lighting,North,4,899
+D0066,2025-02-02,Notebook,Stationery,West,2,149
+D0066,2025-02-02,Pen set,Stationery,West,1,199
+D0066,2025-02-02,Desk tray,Office,West,4,349
+D0067,2025-02-03,Reading lamp,Lighting,South,2,899
+D0067,2025-02-03,Notebook,Stationery,South,3,149
+D0067,2025-02-03,USB cable,Electronics,South,4,249
+D0068,2025-02-03,Pen set,Stationery,South,1,199
+D0068,2025-02-03,USB cable,Electronics,South,2,249
+D0068,2025-02-03,Desk tray,Office,South,2,349
+D0069,2025-02-04,Desk tray,Office,West,2,349
+D0069,2025-02-04,Book stand,Office,West,1,449
+D0069,2025-02-04,USB cable,Electronics,West,1,249
+D0070,2025-02-04,Desk tray,Office,South,4,349
+D0071,2025-02-05,Notebook,Stationery,South,3,149
+D0071,2025-02-05,Book stand,Office,South,3,449
+D0072,2025-02-05,USB cable,Electronics,South,1,249
+D0073,2025-02-06,Notebook,Stationery,North,1,149
+D0073,2025-02-06,Desk tray,Office,North,3,349
+D0074,2025-02-07,USB cable,Electronics,East,4,249
+D0075,2025-02-07,Desk tray,Office,West,4,349
+D0075,2025-02-07,Pen set,Stationery,West,4,199
+D0076,2025-02-08,USB cable,Electronics,West,1,249
+D0076,2025-02-08,Book stand,Office,West,3,449
+D0076,2025-02-08,Pen set,Stationery,West,2,199
+D0077,2025-02-08,Reading lamp,Lighting,West,3,899
+D0078,2025-02-09,Desk tray,Office,East,1,349
+D0078,2025-02-09,Pen set,Stationery,East,2,199
+D0078,2025-02-09,Book stand,Office,East,4,449
+D0079,2025-02-09,USB cable,Electronics,South,3,249
+D0080,2025-02-10,Reading lamp,Lighting,South,3,899
+D0081,2025-02-10,Pen set,Stationery,North,3,199
+D0082,2025-02-11,Notebook,Stationery,West,2,149
+D0082,2025-02-11,Pen set,Stationery,West,1,199
+D0082,2025-02-11,USB cable,Electronics,West,3,249
+D0083,2025-02-11,Reading lamp,Lighting,South,4,899
+D0083,2025-02-11,Notebook,Stationery,South,2,149
+D0084,2025-02-12,Notebook,Stationery,North,4,149
+D0084,2025-02-12,Pen set,Stationery,North,1,199
+D0085,2025-02-12,Pen set,Stationery,West,4,199
+D0086,2025-02-13,Desk tray,Office,West,4,349
+D0086,2025-02-13,Notebook,Stationery,West,3,149
+D0086,2025-02-13,Book stand,Office,West,1,449
+D0087,2025-02-13,Desk tray,Office,South,4,349
+D0088,2025-02-14,USB cable,Electronics,East,4,249
+D0088,2025-02-14,Notebook,Stationery,East,4,149
+D0088,2025-02-14,Desk tray,Office,East,2,349
+D0089,2025-02-14,Pen set,Stationery,South,1,199
+D0090,2025-02-15,Notebook,Stationery,West,3,149
+D0091,2025-02-15,Reading lamp,Lighting,West,2,899
+D0092,2025-02-16,Notebook,Stationery,East,4,149
+D0092,2025-02-16,Pen set,Stationery,East,1,199
+D0093,2025-02-16,Reading lamp,Lighting,East,2,899
+D0094,2025-02-17,Notebook,Stationery,West,3,149
+D0094,2025-02-17,USB cable,Electronics,West,2,249
+D0094,2025-02-17,Reading lamp,Lighting,West,4,899
+D0095,2025-02-17,USB cable,Electronics,South,3,249
+D0095,2025-02-17,Reading lamp,Lighting,South,2,899
+D0096,2025-02-18,USB cable,Electronics,East,4,249
+D0097,2025-02-18,Desk tray,Office,East,1,349
+D0098,2025-02-19,Desk tray,Office,West,3,349
+D0098,2025-02-19,USB cable,Electronics,West,3,249
+D0098,2025-02-19,Book stand,Office,West,1,449
+D0099,2025-02-19,Reading lamp,Lighting,West,4,899
+D0099,2025-02-19,Notebook,Stationery,West,1,149
+D0099,2025-02-19,Desk tray,Office,West,4,349
+D0100,2025-02-20,Reading lamp,Lighting,West,1,899
+D0100,2025-02-20,USB cable,Electronics,West,4,249
+D0101,2025-02-20,Pen set,Stationery,East,2,199
+D0101,2025-02-20,Reading lamp,Lighting,East,2,899
+D0102,2025-02-21,Reading lamp,Lighting,West,3,899
+D0102,2025-02-21,Book stand,Office,West,3,449
+D0103,2025-02-21,Pen set,Stationery,East,2,199
+D0104,2025-02-22,Notebook,Stationery,North,4,149
+D0104,2025-02-22,Desk tray,Office,North,3,349
+D0104,2025-02-22,USB cable,Electronics,North,4,249
+D0105,2025-02-22,USB cable,Electronics,North,1,249
+D0106,2025-02-23,Reading lamp,Lighting,East,4,899
+D0107,2025-02-23,Pen set,Stationery,West,2,199
+D0107,2025-02-23,Book stand,Office,West,1,449
+D0108,2025-02-24,Reading lamp,Lighting,South,4,899
+D0108,2025-02-24,Notebook,Stationery,South,3,149
+D0109,2025-02-24,USB cable,Electronics,South,3,249
+D0109,2025-02-24,Desk tray,Office,South,4,349
+D0110,2025-02-25,Desk tray,Office,East,2,349
+D0110,2025-02-25,Pen set,Stationery,East,1,199
+D0111,2025-02-25,USB cable,Electronics,North,3,249
+D0111,2025-02-25,Desk tray,Office,North,1,349
+D0111,2025-02-25,Reading lamp,Lighting,North,4,899
+D0112,2025-02-26,Pen set,Stationery,West,1,199
+D0112,2025-02-26,Desk tray,Office,West,2,349
+D0113,2025-02-26,USB cable,Electronics,East,4,249
+D0113,2025-02-26,Pen set,Stationery,East,4,199
+D0113,2025-02-26,Reading lamp,Lighting,East,2,899
+D0114,2025-02-27,Notebook,Stationery,South,1,149
+D0114,2025-02-27,Book stand,Office,South,4,449
+D0115,2025-02-27,Notebook,Stationery,West,4,149
+D0115,2025-02-27,Book stand,Office,West,3,449
+D0116,2025-02-28,Pen set,Stationery,East,4,199
+D0116,2025-02-28,USB cable,Electronics,East,2,249
+D0117,2025-02-28,Book stand,Office,West,3,449
+D0117,2025-02-28,Reading lamp,Lighting,West,1,899
+D0117,2025-02-28,USB cable,Electronics,West,3,249
+D0118,2025-03-01,Book stand,Office,West,2,449
+D0118,2025-03-01,Notebook,Stationery,West,4,149
+D0119,2025-03-01,Book stand,Office,South,1,449
+D0119,2025-03-01,Desk tray,Office,South,1,349
+D0119,2025-03-01,Reading lamp,Lighting,South,4,899
+D0120,2025-03-02,Pen set,Stationery,North,1,199
+D0120,2025-03-02,Notebook,Stationery,North,3,149
+D0121,2025-03-02,Reading lamp,Lighting,East,2,899
+D0121,2025-03-02,Book stand,Office,East,2,449
+D0122,2025-03-03,Book stand,Office,South,1,449
+D0122,2025-03-03,Desk tray,Office,South,3,349
+D0122,2025-03-03,Notebook,Stationery,South,1,149
+D0123,2025-03-03,Reading lamp,Lighting,South,2,899
+D0123,2025-03-03,USB cable,Electronics,South,4,249
+D0123,2025-03-03,Pen set,Stationery,South,4,199
+D0124,2025-03-04,Notebook,Stationery,East,4,149
+D0124,2025-03-04,Reading lamp,Lighting,East,4,899
+D0125,2025-03-04,USB cable,Electronics,North,1,249
+D0125,2025-03-04,Notebook,Stationery,North,1,149
+D0125,2025-03-04,Desk tray,Office,North,2,349
+D0126,2025-03-05,Desk tray,Office,South,2,349
+D0126,2025-03-05,Notebook,Stationery,South,3,149
+D0127,2025-03-05,Pen set,Stationery,East,1,199
+D0128,2025-03-06,USB cable,Electronics,East,2,249
+D0128,2025-03-06,Desk tray,Office,East,1,349
+D0129,2025-03-06,Notebook,Stationery,North,4,149
+D0130,2025-03-07,Desk tray,Office,West,4,349
+D0130,2025-03-07,Pen set,Stationery,West,2,199
+D0130,2025-03-07,Book stand,Office,West,2,449
+D0131,2025-03-07,Notebook,Stationery,West,2,149
+D0131,2025-03-07,USB cable,Electronics,West,1,249
+D0132,2025-03-08,Reading lamp,Lighting,North,1,899
+D0132,2025-03-08,USB cable,Electronics,North,3,249
+D0132,2025-03-08,Notebook,Stationery,North,2,149
+D0133,2025-03-08,Reading lamp,Lighting,South,2,899
+D0133,2025-03-08,Pen set,Stationery,South,3,199
+D0134,2025-03-09,USB cable,Electronics,South,4,249
+D0134,2025-03-09,Notebook,Stationery,South,3,149
+D0134,2025-03-09,Book stand,Office,South,2,449
+D0135,2025-03-09,Notebook,Stationery,North,3,149
+D0136,2025-03-10,Desk tray,Office,North,2,349
+D0137,2025-03-10,Desk tray,Office,East,1,349
+D0137,2025-03-10,Pen set,Stationery,East,3,199
+D0138,2025-03-11,Book stand,Office,East,3,449
+D0138,2025-03-11,Pen set,Stationery,East,2,199
+D0138,2025-03-11,Desk tray,Office,East,2,349
+D0139,2025-03-11,Reading lamp,Lighting,West,1,899
+D0139,2025-03-11,Desk tray,Office,West,2,349
+D0140,2025-03-12,Desk tray,Office,West,1,349
+D0140,2025-03-12,Reading lamp,Lighting,West,1,899
+D0140,2025-03-12,Book stand,Office,West,3,449
+D0141,2025-03-12,Reading lamp,Lighting,West,2,899
+D0141,2025-03-12,Pen set,Stationery,West,4,199
+D0142,2025-03-13,Book stand,Office,North,3,449
+D0142,2025-03-13,Reading lamp,Lighting,North,2,899
+D0142,2025-03-13,Notebook,Stationery,North,2,149
+D0143,2025-03-13,USB cable,Electronics,South,1,249
+D0143,2025-03-13,Book stand,Office,South,3,449
+D0144,2025-03-14,Pen set,Stationery,North,4,199
+D0144,2025-03-14,Notebook,Stationery,North,1,149
+D0145,2025-03-15,Book stand,Office,South,2,449
+D0145,2025-03-15,Reading lamp,Lighting,South,4,899
+D0145,2025-03-15,Pen set,Stationery,South,3,199
+D0146,2025-03-15,USB cable,Electronics,West,3,249
+D0146,2025-03-15,Reading lamp,Lighting,West,2,899
+D0146,2025-03-15,Notebook,Stationery,West,3,149
+D0147,2025-03-16,Reading lamp,Lighting,West,4,899
+D0148,2025-03-16,USB cable,Electronics,East,2,249
+D0149,2025-03-17,Book stand,Office,East,2,449
+D0149,2025-03-17,Notebook,Stationery,East,2,149
+D0150,2025-03-17,Notebook,Stationery,West,2,149
+D0150,2025-03-17,USB cable,Electronics,West,3,249
+D0150,2025-03-17,Book stand,Office,West,2,449
+D0151,2025-03-18,Notebook,Stationery,South,1,149
+D0151,2025-03-18,USB cable,Electronics,South,4,249
+D0151,2025-03-18,Reading lamp,Lighting,South,4,899
+D0152,2025-03-18,Notebook,Stationery,East,2,149
+D0153,2025-03-19,Reading lamp,Lighting,South,4,899
+D0153,2025-03-19,Notebook,Stationery,South,1,149
+D0154,2025-03-19,Reading lamp,Lighting,South,4,899
+D0154,2025-03-19,USB cable,Electronics,South,1,249
+D0154,2025-03-19,Notebook,Stationery,South,1,149
+D0155,2025-03-20,Pen set,Stationery,South,2,199
+D0156,2025-03-20,USB cable,Electronics,North,4,249
+D0157,2025-03-21,Pen set,Stationery,West,4,199
+D0158,2025-03-21,USB cable,Electronics,South,2,249
+D0158,2025-03-21,Book stand,Office,South,1,449
+D0158,2025-03-21,Notebook,Stationery,South,2,149
+D0159,2025-03-22,Pen set,Stationery,West,1,199
+D0159,2025-03-22,Notebook,Stationery,West,3,149
+D0160,2025-03-22,Desk tray,Office,East,1,349
+D0160,2025-03-22,Pen set,Stationery,East,4,199
+D0161,2025-03-23,Desk tray,Office,South,2,349
+D0161,2025-03-23,USB cable,Electronics,South,2,249
+D0162,2025-03-23,Book stand,Office,East,1,449
+D0162,2025-03-23,Pen set,Stationery,East,4,199
+D0163,2025-03-24,USB cable,Electronics,South,4,249
+D0164,2025-03-24,Notebook,Stationery,North,4,149
+D0164,2025-03-24,Desk tray,Office,North,4,349
+D0164,2025-03-24,Pen set,Stationery,North,3,199
+D0165,2025-03-25,Reading lamp,Lighting,East,1,899
+D0165,2025-03-25,Notebook,Stationery,East,4,149
+D0165,2025-03-25,Pen set,Stationery,East,1,199
+D0166,2025-03-25,Reading lamp,Lighting,South,2,899
+D0166,2025-03-25,USB cable,Electronics,South,4,249
+D0166,2025-03-25,Book stand,Office,South,2,449
+D0167,2025-03-26,USB cable,Electronics,South,3,249
+D0167,2025-03-26,Book stand,Office,South,4,449
+D0167,2025-03-26,Notebook,Stationery,South,1,149
+D0168,2025-03-26,Pen set,Stationery,South,1,199
+D0168,2025-03-26,Reading lamp,Lighting,South,2,899
+D0169,2025-03-27,Reading lamp,Lighting,West,3,899
+D0169,2025-03-27,USB cable,Electronics,West,4,249
+D0169,2025-03-27,Desk tray,Office,West,3,349
+D0170,2025-03-27,Desk tray,Office,West,4,349
+D0171,2025-03-28,Notebook,Stationery,North,2,149
+D0172,2025-03-28,USB cable,Electronics,East,2,249
+D0172,2025-03-28,Desk tray,Office,East,2,349
+D0173,2025-03-29,Pen set,Stationery,West,2,199
+D0173,2025-03-29,USB cable,Electronics,West,2,249
+D0173,2025-03-29,Notebook,Stationery,West,4,149
+D0174,2025-03-29,Book stand,Office,East,1,449
+D0174,2025-03-29,Notebook,Stationery,East,1,149
+D0175,2025-03-30,Book stand,Office,North,1,449
+D0175,2025-03-30,Pen set,Stationery,North,4,199
+D0176,2025-03-30,USB cable,Electronics,South,4,249
+D0177,2025-03-31,Book stand,Office,North,2,449
+D0178,2025-03-31,Desk tray,Office,North,3,349
+D0178,2025-03-31,Book stand,Office,North,1,449
+D0178,2025-03-31,USB cable,Electronics,North,3,249
+D0179,2025-04-01,Reading lamp,Lighting,South,4,899
+D0179,2025-04-01,Book stand,Office,South,3,449
+D0179,2025-04-01,Pen set,Stationery,South,1,199
+D0180,2025-04-01,Pen set,Stationery,East,1,199
+D0180,2025-04-01,Desk tray,Office,East,3,349
+D0181,2025-04-02,Reading lamp,Lighting,East,3,899
+D0181,2025-04-02,Desk tray,Office,East,1,349
+D0181,2025-04-02,Book stand,Office,East,2,449
+D0182,2025-04-02,Reading lamp,Lighting,North,3,899
+D0183,2025-04-03,Reading lamp,Lighting,South,1,899
+D0183,2025-04-03,Pen set,Stationery,South,4,199
+D0184,2025-04-03,Book stand,Office,South,2,449
+D0184,2025-04-03,Notebook,Stationery,South,1,149
+D0184,2025-04-03,Desk tray,Office,South,3,349
+D0185,2025-04-04,Reading lamp,Lighting,East,1,899
+D0185,2025-04-04,Notebook,Stationery,East,3,149
+D0185,2025-04-04,USB cable,Electronics,East,4,249
+D0186,2025-04-04,Book stand,Office,East,4,449
+D0186,2025-04-04,Notebook,Stationery,East,2,149
+D0187,2025-04-05,Pen set,Stationery,North,2,199
+D0187,2025-04-05,Reading lamp,Lighting,North,3,899
+D0187,2025-04-05,Desk tray,Office,North,2,349
+D0188,2025-04-05,Notebook,Stationery,East,1,149
+D0188,2025-04-05,Desk tray,Office,East,3,349
+D0189,2025-04-06,USB cable,Electronics,North,4,249
+D0190,2025-04-06,Pen set,Stationery,East,2,199
+D0190,2025-04-06,USB cable,Electronics,East,3,249
+D0190,2025-04-06,Book stand,Office,East,1,449
+D0191,2025-04-07,Notebook,Stationery,North,2,149
+D0191,2025-04-07,Reading lamp,Lighting,North,1,899
+D0191,2025-04-07,USB cable,Electronics,North,3,249
+D0192,2025-04-07,Notebook,Stationery,North,4,149
+D0192,2025-04-07,Reading lamp,Lighting,North,4,899
+D0193,2025-04-08,Pen set,Stationery,North,1,199
+D0194,2025-04-08,Notebook,Stationery,North,4,149
+D0194,2025-04-08,USB cable,Electronics,North,1,249
+D0194,2025-04-08,Pen set,Stationery,North,2,199
+D0195,2025-04-09,Pen set,Stationery,West,2,199
+D0195,2025-04-09,Reading lamp,Lighting,West,2,899
+D0195,2025-04-09,Notebook,Stationery,West,4,149
+D0196,2025-04-09,Reading lamp,Lighting,North,3,899
+D0196,2025-04-09,USB cable,Electronics,North,3,249
+D0197,2025-04-10,Book stand,Office,East,1,449
+D0197,2025-04-10,Desk tray,Office,East,3,349
+D0197,2025-04-10,Pen set,Stationery,East,4,199
+D0198,2025-04-10,Notebook,Stationery,East,1,149
+D0199,2025-04-11,Book stand,Office,East,3,449
+D0200,2025-04-11,Book stand,Office,West,4,449
+D0200,2025-04-11,Pen set,Stationery,West,4,199
+D0201,2025-04-12,USB cable,Electronics,East,4,249
+D0201,2025-04-12,Notebook,Stationery,East,1,149
+D0201,2025-04-12,Desk tray,Office,East,1,349
+D0202,2025-04-12,Notebook,Stationery,East,1,149
+D0202,2025-04-12,Desk tray,Office,East,4,349
+D0203,2025-04-13,Pen set,Stationery,West,2,199
+D0204,2025-04-13,USB cable,Electronics,South,2,249
+D0204,2025-04-13,Book stand,Office,South,3,449
+D0204,2025-04-13,Desk tray,Office,South,1,349
+D0205,2025-04-14,Book stand,Office,West,3,449
+D0205,2025-04-14,USB cable,Electronics,West,1,249
+D0205,2025-04-14,Desk tray,Office,West,3,349
+D0206,2025-04-14,Desk tray,Office,South,3,349
+D0207,2025-04-15,Notebook,Stationery,South,3,149
+D0207,2025-04-15,Desk tray,Office,South,4,349
+D0207,2025-04-15,USB cable,Electronics,South,4,249
+D0208,2025-04-15,Pen set,Stationery,North,1,199
+D0209,2025-04-16,Pen set,Stationery,East,1,199
+D0210,2025-04-16,USB cable,Electronics,East,2,249
+D0211,2025-04-17,Notebook,Stationery,West,4,149
+D0211,2025-04-17,Reading lamp,Lighting,West,3,899
+D0212,2025-04-17,USB cable,Electronics,East,4,249
+D0212,2025-04-17,Pen set,Stationery,East,2,199
+D0212,2025-04-17,Reading lamp,Lighting,East,4,899
+D0213,2025-04-18,Notebook,Stationery,South,1,149
+D0214,2025-04-18,Reading lamp,Lighting,South,3,899
+D0214,2025-04-18,Book stand,Office,South,1,449
+D0215,2025-04-19,Notebook,Stationery,South,2,149
+D0215,2025-04-19,Desk tray,Office,South,3,349
+D0216,2025-04-19,Notebook,Stationery,North,3,149
+D0216,2025-04-19,Book stand,Office,North,1,449
+D0216,2025-04-19,Pen set,Stationery,North,2,199
+D0217,2025-04-20,Desk tray,Office,North,3,349
+D0217,2025-04-20,Book stand,Office,North,1,449
+D0217,2025-04-20,Reading lamp,Lighting,North,2,899
+D0218,2025-04-21,Notebook,Stationery,West,4,149
+D0219,2025-04-21,Book stand,Office,West,4,449
+D0220,2025-04-22,Notebook,Stationery,East,3,149
+D0221,2025-04-22,Notebook,Stationery,West,4,149
+D0222,2025-04-23,USB cable,Electronics,North,1,249
+D0223,2025-04-23,Reading lamp,Lighting,East,4,899
+D0223,2025-04-23,Book stand,Office,East,2,449
+D0224,2025-04-24,USB cable,Electronics,South,1,249
+D0225,2025-04-24,Pen set,Stationery,East,4,199
+D0225,2025-04-24,Reading lamp,Lighting,East,3,899
+D0226,2025-04-25,Desk tray,Office,East,2,349
+D0227,2025-04-25,USB cable,Electronics,East,1,249
+D0227,2025-04-25,Pen set,Stationery,East,1,199
+D0228,2025-04-26,Notebook,Stationery,South,1,149
+D0228,2025-04-26,Pen set,Stationery,South,2,199
+D0228,2025-04-26,Reading lamp,Lighting,South,3,899
+D0229,2025-04-26,USB cable,Electronics,East,2,249
+D0229,2025-04-26,Notebook,Stationery,East,4,149
+D0230,2025-04-27,USB cable,Electronics,West,2,249
+D0230,2025-04-27,Desk tray,Office,West,2,349
+D0230,2025-04-27,Notebook,Stationery,West,3,149
+D0231,2025-04-27,Pen set,Stationery,South,3,199
+D0231,2025-04-27,Book stand,Office,South,2,449
+D0232,2025-04-28,Desk tray,Office,South,2,349
+D0232,2025-04-28,Pen set,Stationery,South,1,199
+D0232,2025-04-28,Notebook,Stationery,South,2,149
+D0233,2025-04-28,USB cable,Electronics,North,1,249
+D0233,2025-04-28,Book stand,Office,North,1,449
+D0234,2025-04-29,Reading lamp,Lighting,North,4,899
+D0234,2025-04-29,Desk tray,Office,North,1,349
+D0235,2025-04-29,Reading lamp,Lighting,East,2,899
+D0236,2025-04-30,USB cable,Electronics,East,1,249
+D0237,2025-04-30,Book stand,Office,South,4,449
+D0237,2025-04-30,USB cable,Electronics,South,4,249
+D0238,2025-05-01,Notebook,Stationery,East,1,149
+D0239,2025-05-01,USB cable,Electronics,North,2,249
+D0239,2025-05-01,Notebook,Stationery,North,3,149
+D0239,2025-05-01,Book stand,Office,North,1,449
+D0240,2025-05-02,USB cable,Electronics,South,1,249
+D0240,2025-05-02,Pen set,Stationery,South,1,199
+D0241,2025-05-02,USB cable,Electronics,West,3,249
+D0241,2025-05-02,Pen set,Stationery,West,3,199
+D0242,2025-05-03,Desk tray,Office,North,1,349
+D0242,2025-05-03,Notebook,Stationery,North,4,149
+D0243,2025-05-03,Pen set,Stationery,South,1,199
+D0243,2025-05-03,Desk tray,Office,South,3,349
+D0243,2025-05-03,Notebook,Stationery,South,2,149
+D0244,2025-05-04,USB cable,Electronics,East,4,249
+D0245,2025-05-04,Book stand,Office,West,1,449
+D0246,2025-05-05,USB cable,Electronics,South,2,249
+D0246,2025-05-05,Desk tray,Office,South,2,349
+D0247,2025-05-05,Book stand,Office,West,3,449
+D0248,2025-05-06,USB cable,Electronics,North,1,249
+D0248,2025-05-06,Book stand,Office,North,3,449
+D0249,2025-05-06,Desk tray,Office,North,1,349
+D0250,2025-05-07,Reading lamp,Lighting,West,3,899
+D0250,2025-05-07,Desk tray,Office,West,4,349
+D0250,2025-05-07,USB cable,Electronics,West,1,249
+D0251,2025-05-07,USB cable,Electronics,North,2,249
+D0251,2025-05-07,Notebook,Stationery,North,3,149
+D0252,2025-05-08,USB cable,Electronics,West,2,249
+D0252,2025-05-08,Book stand,Office,West,4,449
+D0252,2025-05-08,Notebook,Stationery,West,1,149
+D0253,2025-05-08,Book stand,Office,East,3,449
+D0253,2025-05-08,Reading lamp,Lighting,East,4,899
+D0254,2025-05-09,Reading lamp,Lighting,East,3,899
+D0255,2025-05-09,USB cable,Electronics,West,2,249
+D0255,2025-05-09,Book stand,Office,West,4,449
+D0255,2025-05-09,Notebook,Stationery,West,4,149
+D0256,2025-05-10,Reading lamp,Lighting,North,3,899
+D0257,2025-05-10,Reading lamp,Lighting,North,3,899
+D0258,2025-05-11,Pen set,Stationery,South,4,199
+D0258,2025-05-11,Book stand,Office,South,3,449
+D0258,2025-05-11,USB cable,Electronics,South,2,249
+D0259,2025-05-11,Notebook,Stationery,South,1,149
+D0260,2025-05-12,Book stand,Office,South,4,449
+D0260,2025-05-12,Reading lamp,Lighting,South,4,899
+D0260,2025-05-12,Pen set,Stationery,South,2,199
+D0261,2025-05-12,Reading lamp,Lighting,North,1,899
+D0262,2025-05-13,Pen set,Stationery,East,4,199
+D0262,2025-05-13,Desk tray,Office,East,2,349
+D0262,2025-05-13,Reading lamp,Lighting,East,3,899
+D0263,2025-05-13,USB cable,Electronics,East,2,249
+D0263,2025-05-13,Book stand,Office,East,3,449
+D0264,2025-05-14,Desk tray,Office,East,4,349
+D0264,2025-05-14,Pen set,Stationery,East,1,199
+D0265,2025-05-14,Notebook,Stationery,South,3,149
+D0265,2025-05-14,Desk tray,Office,South,1,349
+D0265,2025-05-14,Reading lamp,Lighting,South,4,899
+D0266,2025-05-15,Desk tray,Office,West,3,349
+D0267,2025-05-15,Pen set,Stationery,East,2,199
+D0267,2025-05-15,Reading lamp,Lighting,East,3,899
+D0268,2025-05-16,Pen set,Stationery,North,3,199
+D0268,2025-05-16,Book stand,Office,North,3,449
+D0269,2025-05-16,Desk tray,Office,West,1,349
+D0269,2025-05-16,Notebook,Stationery,West,2,149
+D0269,2025-05-16,USB cable,Electronics,West,3,249
+D0270,2025-05-17,Desk tray,Office,East,1,349
+D0270,2025-05-17,Notebook,Stationery,East,3,149
+D0270,2025-05-17,Book stand,Office,East,3,449
+D0271,2025-05-17,Notebook,Stationery,South,2,149
+D0271,2025-05-17,USB cable,Electronics,South,3,249
+D0271,2025-05-17,Reading lamp,Lighting,South,1,899
+D0272,2025-05-18,Book stand,Office,South,1,449
+D0273,2025-05-18,Desk tray,Office,East,3,349
+D0273,2025-05-18,Notebook,Stationery,East,1,149
+D0273,2025-05-18,Reading lamp,Lighting,East,4,899
+D0274,2025-05-19,Reading lamp,Lighting,North,4,899
+D0274,2025-05-19,USB cable,Electronics,North,2,249
+D0274,2025-05-19,Desk tray,Office,North,2,349
+D0275,2025-05-19,Desk tray,Office,North,2,349
+D0275,2025-05-19,Notebook,Stationery,North,4,149
+D0275,2025-05-19,Reading lamp,Lighting,North,3,899
+D0276,2025-05-20,USB cable,Electronics,North,1,249
+D0276,2025-05-20,Pen set,Stationery,North,3,199
+D0277,2025-05-20,Notebook,Stationery,West,4,149
+D0277,2025-05-20,Desk tray,Office,West,4,349
+D0278,2025-05-21,Pen set,Stationery,West,3,199
+D0278,2025-05-21,Book stand,Office,West,1,449
+D0278,2025-05-21,Notebook,Stationery,West,2,149
+D0279,2025-05-21,Pen set,Stationery,East,2,199
+D0279,2025-05-21,Book stand,Office,East,3,449
+D0279,2025-05-21,Desk tray,Office,East,2,349
+D0280,2025-05-22,Book stand,Office,North,2,449
+D0281,2025-05-22,Reading lamp,Lighting,North,3,899
+D0281,2025-05-22,Pen set,Stationery,North,1,199
+D0282,2025-05-23,Pen set,Stationery,North,2,199
+D0282,2025-05-23,Notebook,Stationery,North,2,149
+D0283,2025-05-23,Book stand,Office,East,3,449
+D0284,2025-05-24,USB cable,Electronics,North,4,249
+D0284,2025-05-24,Desk tray,Office,North,3,349
+D0284,2025-05-24,Notebook,Stationery,North,4,149
+D0285,2025-05-24,Reading lamp,Lighting,East,4,899
+D0285,2025-05-24,Desk tray,Office,East,4,349
+D0286,2025-05-25,Notebook,Stationery,West,4,149
+D0287,2025-05-25,Reading lamp,Lighting,North,1,899
+D0287,2025-05-25,Book stand,Office,North,3,449
+D0287,2025-05-25,Notebook,Stationery,North,2,149
+D0288,2025-05-26,Notebook,Stationery,West,1,149
+D0288,2025-05-26,USB cable,Electronics,West,1,249
+D0289,2025-05-27,USB cable,Electronics,West,3,249
+D0289,2025-05-27,Reading lamp,Lighting,West,4,899
+D0289,2025-05-27,Notebook,Stationery,West,2,149
+D0290,2025-05-27,Book stand,Office,West,3,449
+D0290,2025-05-27,Reading lamp,Lighting,West,1,899
+D0290,2025-05-27,Desk tray,Office,West,1,349
+D0291,2025-05-28,Notebook,Stationery,South,1,149
+D0291,2025-05-28,USB cable,Electronics,South,2,249
+D0291,2025-05-28,Reading lamp,Lighting,South,1,899
+D0292,2025-05-28,Book stand,Office,East,3,449
+D0292,2025-05-28,Reading lamp,Lighting,East,4,899
+D0293,2025-05-29,Reading lamp,Lighting,East,3,899
+D0294,2025-05-29,Book stand,Office,North,1,449
+D0294,2025-05-29,Notebook,Stationery,North,1,149
+D0294,2025-05-29,Reading lamp,Lighting,North,3,899
+D0295,2025-05-30,Book stand,Office,East,2,449
+D0295,2025-05-30,Desk tray,Office,East,2,349
+D0295,2025-05-30,Pen set,Stationery,East,4,199
+D0296,2025-05-30,Pen set,Stationery,East,2,199
+D0297,2025-05-31,Book stand,Office,East,1,449
+D0297,2025-05-31,Notebook,Stationery,East,4,149
+D0298,2025-05-31,Pen set,Stationery,South,1,199
+D0299,2025-06-01,Reading lamp,Lighting,South,1,899
+D0299,2025-06-01,USB cable,Electronics,South,1,249
+D0299,2025-06-01,Desk tray,Office,South,2,349
+D0300,2025-06-01,Book stand,Office,East,4,449
+D0301,2025-06-02,Notebook,Stationery,South,2,149
+D0302,2025-06-02,Book stand,Office,West,2,449
+D0302,2025-06-02,USB cable,Electronics,West,2,249
+D0303,2025-06-03,Desk tray,Office,South,4,349
+D0303,2025-06-03,Pen set,Stationery,South,4,199
+D0303,2025-06-03,Notebook,Stationery,South,3,149
+D0304,2025-06-03,Book stand,Office,East,2,449
+D0305,2025-06-04,USB cable,Electronics,East,2,249
+D0305,2025-06-04,Pen set,Stationery,East,1,199
+D0306,2025-06-04,Pen set,Stationery,West,1,199
+D0306,2025-06-04,Reading lamp,Lighting,West,2,899
+D0307,2025-06-05,Reading lamp,Lighting,West,4,899
+D0307,2025-06-05,Desk tray,Office,West,2,349
+D0307,2025-06-05,Notebook,Stationery,West,3,149
+D0308,2025-06-05,USB cable,Electronics,South,2,249
+D0308,2025-06-05,Pen set,Stationery,South,3,199
+D0309,2025-06-06,Book stand,Office,North,3,449
+D0310,2025-06-06,Book stand,Office,South,3,449
+D0310,2025-06-06,Pen set,Stationery,South,4,199
+D0310,2025-06-06,USB cable,Electronics,South,4,249
+D0311,2025-06-07,USB cable,Electronics,West,1,249
+D0311,2025-06-07,Notebook,Stationery,West,4,149
+D0311,2025-06-07,Reading lamp,Lighting,West,4,899
+D0312,2025-06-07,Book stand,Office,East,4,449
+D0312,2025-06-07,Notebook,Stationery,East,4,149
+D0312,2025-06-07,Reading lamp,Lighting,East,3,899
+D0313,2025-06-08,USB cable,Electronics,North,2,249
+D0313,2025-06-08,Pen set,Stationery,North,1,199
+D0313,2025-06-08,Notebook,Stationery,North,1,149
+D0314,2025-06-08,Pen set,Stationery,North,1,199
+D0315,2025-06-09,Book stand,Office,North,1,449
+D0315,2025-06-09,Reading lamp,Lighting,North,4,899
+D0316,2025-06-09,Desk tray,Office,North,3,349
+D0316,2025-06-09,Pen set,Stationery,North,1,199
+D0316,2025-06-09,USB cable,Electronics,North,1,249
+D0317,2025-06-10,Reading lamp,Lighting,West,3,899
+D0317,2025-06-10,Book stand,Office,West,1,449
+D0317,2025-06-10,Notebook,Stationery,West,2,149
+D0318,2025-06-10,Pen set,Stationery,North,3,199
+D0318,2025-06-10,USB cable,Electronics,North,2,249
+D0319,2025-06-11,Desk tray,Office,South,2,349
+D0319,2025-06-11,Pen set,Stationery,South,3,199
+D0320,2025-06-11,USB cable,Electronics,South,1,249
+D0320,2025-06-11,Desk tray,Office,South,4,349
+D0320,2025-06-11,Notebook,Stationery,South,4,149
+D0321,2025-06-12,Pen set,Stationery,West,3,199
+D0321,2025-06-12,USB cable,Electronics,West,3,249
+D0322,2025-06-12,Pen set,Stationery,West,1,199
+D0323,2025-06-13,USB cable,Electronics,West,2,249
+D0324,2025-06-13,USB cable,Electronics,East,1,249
+D0325,2025-06-14,Notebook,Stationery,West,4,149
+D0325,2025-06-14,Reading lamp,Lighting,West,3,899
+D0326,2025-06-14,USB cable,Electronics,South,2,249
+D0326,2025-06-14,Book stand,Office,South,4,449
+D0326,2025-06-14,Notebook,Stationery,South,1,149
+D0327,2025-06-15,Book stand,Office,South,2,449
+D0328,2025-06-15,Notebook,Stationery,North,3,149
+D0328,2025-06-15,Reading lamp,Lighting,North,2,899
+D0328,2025-06-15,Desk tray,Office,North,1,349
+D0329,2025-06-16,Notebook,Stationery,East,1,149
+D0329,2025-06-16,Pen set,Stationery,East,3,199
+D0330,2025-06-16,Reading lamp,Lighting,North,4,899
+D0331,2025-06-17,USB cable,Electronics,North,4,249
+D0332,2025-06-17,Pen set,Stationery,North,2,199
+D0332,2025-06-17,Reading lamp,Lighting,North,1,899
+D0332,2025-06-17,Notebook,Stationery,North,3,149
+D0333,2025-06-18,Desk tray,Office,West,4,349
+D0333,2025-06-18,Notebook,Stationery,West,4,149
+D0334,2025-06-18,Notebook,Stationery,South,3,149
+D0335,2025-06-19,USB cable,Electronics,South,4,249
+D0335,2025-06-19,Notebook,Stationery,South,4,149
+D0335,2025-06-19,Reading lamp,Lighting,South,2,899
+D0336,2025-06-19,Book stand,Office,East,1,449
+D0336,2025-06-19,USB cable,Electronics,East,4,249
+D0336,2025-06-19,Reading lamp,Lighting,East,3,899
+D0337,2025-06-20,Reading lamp,Lighting,East,3,899
+D0337,2025-06-20,Pen set,Stationery,East,3,199
+D0338,2025-06-20,Notebook,Stationery,East,2,149
+D0339,2025-06-21,USB cable,Electronics,East,4,249
+D0339,2025-06-21,Book stand,Office,East,2,449
+D0339,2025-06-21,Reading lamp,Lighting,East,4,899
+D0340,2025-06-21,Book stand,Office,North,4,449
+D0340,2025-06-21,USB cable,Electronics,North,4,249
+D0341,2025-06-22,Book stand,Office,East,2,449
+D0341,2025-06-22,Notebook,Stationery,East,3,149
+D0341,2025-06-22,USB cable,Electronics,East,4,249
+D0342,2025-06-22,Notebook,Stationery,North,1,149
+D0342,2025-06-22,Desk tray,Office,North,4,349
+D0342,2025-06-22,Pen set,Stationery,North,4,199
+D0343,2025-06-23,Pen set,Stationery,North,4,199
+D0343,2025-06-23,Desk tray,Office,North,2,349
+D0344,2025-06-23,USB cable,Electronics,East,2,249
+D0344,2025-06-23,Reading lamp,Lighting,East,4,899
+D0344,2025-06-23,Book stand,Office,East,1,449
+D0345,2025-06-24,USB cable,Electronics,West,1,249
+D0345,2025-06-24,Book stand,Office,West,4,449
+D0346,2025-06-24,USB cable,Electronics,West,4,249
+D0347,2025-06-25,Desk tray,Office,West,2,349
+D0347,2025-06-25,Notebook,Stationery,West,1,149
+D0348,2025-06-25,Book stand,Office,West,3,449
+D0348,2025-06-25,Pen set,Stationery,West,4,199
+D0349,2025-06-26,Pen set,Stationery,East,4,199
+D0349,2025-06-26,Desk tray,Office,East,3,349
+D0349,2025-06-26,USB cable,Electronics,East,3,249
+D0350,2025-06-26,USB cable,Electronics,North,2,249
+D0350,2025-06-26,Reading lamp,Lighting,North,4,899
+D0351,2025-06-27,Notebook,Stationery,West,4,149
+D0352,2025-06-27,Pen set,Stationery,South,2,199
+D0352,2025-06-27,Reading lamp,Lighting,South,3,899
+D0353,2025-06-28,Book stand,Office,North,2,449
+D0353,2025-06-28,Reading lamp,Lighting,North,2,899
+D0353,2025-06-28,Desk tray,Office,North,4,349
+D0354,2025-06-28,USB cable,Electronics,South,3,249
+D0354,2025-06-28,Book stand,Office,South,3,449
+D0354,2025-06-28,Notebook,Stationery,South,2,149
+D0355,2025-06-29,Desk tray,Office,West,4,349
+D0356,2025-06-29,Desk tray,Office,East,4,349
+D0357,2025-06-30,Reading lamp,Lighting,North,4,899
+D0357,2025-06-30,Notebook,Stationery,North,1,149
+D0357,2025-06-30,USB cable,Electronics,North,1,249
+D0358,2025-06-30,Book stand,Office,West,4,449
+D0358,2025-06-30,Notebook,Stationery,West,2,149
+D0359,2025-07-01,Book stand,Office,South,3,449
+D0359,2025-07-01,Reading lamp,Lighting,South,4,899
+D0359,2025-07-01,USB cable,Electronics,South,3,249
+D0360,2025-07-01,Pen set,Stationery,North,1,199
+D0360,2025-07-01,Reading lamp,Lighting,North,4,899
+D0361,2025-07-02,Notebook,Stationery,West,2,149
+D0362,2025-07-03,Reading lamp,Lighting,East,1,899
+D0362,2025-07-03,USB cable,Electronics,East,1,249
+D0363,2025-07-03,Notebook,Stationery,East,2,149
+D0363,2025-07-03,USB cable,Electronics,East,1,249
+D0363,2025-07-03,Pen set,Stationery,East,1,199
+D0364,2025-07-04,Pen set,Stationery,East,3,199
+D0364,2025-07-04,USB cable,Electronics,East,3,249
+D0364,2025-07-04,Desk tray,Office,East,1,349
+D0365,2025-07-04,Desk tray,Office,West,4,349
+D0365,2025-07-04,Book stand,Office,West,4,449
+D0366,2025-07-05,Book stand,Office,West,2,449
+D0366,2025-07-05,Reading lamp,Lighting,West,2,899
+D0367,2025-07-05,Desk tray,Office,South,3,349
+D0368,2025-07-06,USB cable,Electronics,West,1,249
+D0368,2025-07-06,Reading lamp,Lighting,West,3,899
+D0368,2025-07-06,Desk tray,Office,West,1,349
+D0369,2025-07-06,Pen set,Stationery,West,2,199
+D0369,2025-07-06,Reading lamp,Lighting,West,1,899
+D0369,2025-07-06,Book stand,Office,West,4,449
+D0370,2025-07-07,Notebook,Stationery,South,4,149
+D0370,2025-07-07,Book stand,Office,South,3,449
+D0371,2025-07-07,USB cable,Electronics,North,3,249
+D0372,2025-07-08,Book stand,Office,East,4,449
+D0372,2025-07-08,Desk tray,Office,East,1,349
+D0373,2025-07-08,Pen set,Stationery,West,3,199
+D0373,2025-07-08,Reading lamp,Lighting,West,3,899
+D0373,2025-07-08,Desk tray,Office,West,2,349
+D0374,2025-07-09,Book stand,Office,South,1,449
+D0375,2025-07-09,Desk tray,Office,South,3,349
+D0375,2025-07-09,Book stand,Office,South,1,449
+D0376,2025-07-10,Notebook,Stationery,West,2,149
+D0376,2025-07-10,Book stand,Office,West,2,449
+D0377,2025-07-10,USB cable,Electronics,South,2,249
+D0377,2025-07-10,Desk tray,Office,South,3,349
+D0378,2025-07-11,Reading lamp,Lighting,South,4,899
+D0378,2025-07-11,USB cable,Electronics,South,2,249
+D0379,2025-07-11,Desk tray,Office,West,2,349
+D0379,2025-07-11,USB cable,Electronics,West,4,249
+D0379,2025-07-11,Pen set,Stationery,West,3,199
+D0380,2025-07-12,Desk tray,Office,South,3,349
+D0380,2025-07-12,Reading lamp,Lighting,South,2,899
+D0380,2025-07-12,USB cable,Electronics,South,3,249
+D0381,2025-07-12,Pen set,Stationery,West,1,199
+D0381,2025-07-12,Desk tray,Office,West,4,349
+D0381,2025-07-12,Book stand,Office,West,3,449
+D0382,2025-07-13,USB cable,Electronics,South,2,249
+D0382,2025-07-13,Pen set,Stationery,South,1,199
+D0383,2025-07-13,Desk tray,Office,East,2,349
+D0383,2025-07-13,Notebook,Stationery,East,2,149
+D0384,2025-07-14,Pen set,Stationery,South,4,199
+D0385,2025-07-14,Reading lamp,Lighting,West,3,899
+D0385,2025-07-14,Notebook,Stationery,West,4,149
+D0385,2025-07-14,Book stand,Office,West,1,449
+D0386,2025-07-15,Book stand,Office,West,2,449
+D0386,2025-07-15,Notebook,Stationery,West,4,149
+D0387,2025-07-15,Desk tray,Office,North,4,349
+D0387,2025-07-15,Book stand,Office,North,2,449
+D0388,2025-07-16,Pen set,Stationery,East,2,199
+D0388,2025-07-16,USB cable,Electronics,East,3,249
+D0388,2025-07-16,Book stand,Office,East,3,449
+D0389,2025-07-16,Reading lamp,Lighting,South,4,899
+D0389,2025-07-16,Book stand,Office,South,3,449
+D0390,2025-07-17,Desk tray,Office,North,4,349
+D0390,2025-07-17,Reading lamp,Lighting,North,1,899
+D0390,2025-07-17,Pen set,Stationery,North,2,199
+D0391,2025-07-17,Desk tray,Office,East,3,349
+D0391,2025-07-17,Reading lamp,Lighting,East,4,899
+D0391,2025-07-17,Notebook,Stationery,East,2,149
+D0392,2025-07-18,Reading lamp,Lighting,East,3,899
+D0393,2025-07-18,Reading lamp,Lighting,South,4,899
+D0394,2025-07-19,Desk tray,Office,South,1,349
+D0395,2025-07-19,Book stand,Office,West,4,449
+D0395,2025-07-19,Pen set,Stationery,West,4,199
+D0396,2025-07-20,USB cable,Electronics,South,2,249
+D0396,2025-07-20,Notebook,Stationery,South,4,149
+D0396,2025-07-20,Pen set,Stationery,South,4,199
+D0397,2025-07-20,Book stand,Office,West,1,449
+D0398,2025-07-21,Reading lamp,Lighting,West,3,899
+D0398,2025-07-21,Desk tray,Office,West,3,349
+D0399,2025-07-21,Book stand,Office,South,1,449
+D0400,2025-07-22,Book stand,Office,North,2,449
+D0400,2025-07-22,Reading lamp,Lighting,North,1,899
+D0400,2025-07-22,Pen set,Stationery,North,2,199
+D0401,2025-07-22,Desk tray,Office,West,2,349
+D0402,2025-07-23,Pen set,Stationery,South,2,199
+D0403,2025-07-23,Book stand,Office,South,2,449
+D0403,2025-07-23,USB cable,Electronics,South,4,249
+D0404,2025-07-24,Pen set,Stationery,West,2,199
+D0404,2025-07-24,Desk tray,Office,West,3,349
+D0404,2025-07-24,Reading lamp,Lighting,West,3,899
+D0405,2025-07-24,USB cable,Electronics,North,1,249
+D0406,2025-07-25,Book stand,Office,West,2,449
+D0407,2025-07-25,USB cable,Electronics,North,1,249
+D0408,2025-07-26,USB cable,Electronics,North,4,249
+D0408,2025-07-26,Reading lamp,Lighting,North,1,899
+D0408,2025-07-26,Notebook,Stationery,North,2,149
+D0409,2025-07-26,Book stand,Office,South,2,449
+D0409,2025-07-26,USB cable,Electronics,South,3,249
+D0409,2025-07-26,Pen set,Stationery,South,2,199
+D0410,2025-07-27,Reading lamp,Lighting,South,3,899
+D0410,2025-07-27,Desk tray,Office,South,4,349
+D0411,2025-07-27,Desk tray,Office,North,2,349
+D0412,2025-07-28,Desk tray,Office,South,1,349
+D0412,2025-07-28,USB cable,Electronics,South,3,249
+D0412,2025-07-28,Book stand,Office,South,1,449
+D0413,2025-07-28,Reading lamp,Lighting,North,2,899
+D0414,2025-07-29,Book stand,Office,South,2,449
+D0415,2025-07-29,Reading lamp,Lighting,North,4,899
+D0415,2025-07-29,Desk tray,Office,North,4,349
+D0416,2025-07-30,Notebook,Stationery,East,2,149
+D0416,2025-07-30,USB cable,Electronics,East,1,249
+D0416,2025-07-30,Pen set,Stationery,East,4,199
+D0417,2025-07-30,Pen set,Stationery,East,3,199
+D0417,2025-07-30,Desk tray,Office,East,3,349
+D0418,2025-07-31,USB cable,Electronics,North,1,249
+D0418,2025-07-31,Notebook,Stationery,North,3,149
+D0419,2025-07-31,Reading lamp,Lighting,North,1,899
+D0420,2025-08-01,Notebook,Stationery,North,1,149
+D0421,2025-08-01,Notebook,Stationery,South,4,149
+D0421,2025-08-01,Book stand,Office,South,3,449
+D0422,2025-08-02,Reading lamp,Lighting,East,4,899
+D0422,2025-08-02,Notebook,Stationery,East,4,149
+D0423,2025-08-02,USB cable,Electronics,North,1,249
+D0424,2025-08-03,Pen set,Stationery,East,1,199
+D0425,2025-08-03,Book stand,Office,South,2,449
+D0425,2025-08-03,Notebook,Stationery,South,3,149
+D0425,2025-08-03,Desk tray,Office,South,2,349
+D0426,2025-08-04,Notebook,Stationery,East,3,149
+D0427,2025-08-04,Pen set,Stationery,West,1,199
+D0427,2025-08-04,Book stand,Office,West,4,449
+D0428,2025-08-05,USB cable,Electronics,North,3,249
+D0428,2025-08-05,Notebook,Stationery,North,4,149
+D0428,2025-08-05,Reading lamp,Lighting,North,1,899
+D0429,2025-08-05,Pen set,Stationery,West,4,199
+D0429,2025-08-05,Book stand,Office,West,1,449
+D0429,2025-08-05,USB cable,Electronics,West,3,249
+D0430,2025-08-06,Desk tray,Office,North,3,349
+D0430,2025-08-06,Book stand,Office,North,1,449
+D0430,2025-08-06,Notebook,Stationery,North,4,149
+D0431,2025-08-06,USB cable,Electronics,North,2,249
+D0431,2025-08-06,Pen set,Stationery,North,2,199
+D0431,2025-08-06,Desk tray,Office,North,1,349
+D0432,2025-08-07,Book stand,Office,North,4,449
+D0433,2025-08-08,Pen set,Stationery,East,2,199
+D0434,2025-08-08,USB cable,Electronics,West,2,249
+D0434,2025-08-08,Notebook,Stationery,West,1,149
+D0434,2025-08-08,Desk tray,Office,West,2,349
+D0435,2025-08-09,Book stand,Office,South,2,449
+D0436,2025-08-09,Pen set,Stationery,South,3,199
+D0436,2025-08-09,Reading lamp,Lighting,South,2,899
+D0436,2025-08-09,USB cable,Electronics,South,1,249
+D0437,2025-08-10,Reading lamp,Lighting,South,2,899
+D0437,2025-08-10,Desk tray,Office,South,3,349
+D0437,2025-08-10,Notebook,Stationery,South,2,149
+D0438,2025-08-10,Notebook,Stationery,South,2,149
+D0439,2025-08-11,Desk tray,Office,East,1,349
+D0440,2025-08-11,USB cable,Electronics,South,1,249
+D0440,2025-08-11,Pen set,Stationery,South,1,199
+D0441,2025-08-12,USB cable,Electronics,East,1,249
+D0442,2025-08-12,USB cable,Electronics,South,3,249
+D0443,2025-08-13,Pen set,Stationery,South,3,199
+D0444,2025-08-13,Notebook,Stationery,West,1,149
+D0444,2025-08-13,Desk tray,Office,West,4,349
+D0445,2025-08-14,Notebook,Stationery,West,2,149
+D0445,2025-08-14,Desk tray,Office,West,3,349
+D0446,2025-08-14,Book stand,Office,North,2,449
+D0447,2025-08-15,Notebook,Stationery,South,2,149
+D0447,2025-08-15,Pen set,Stationery,South,4,199
+D0448,2025-08-15,Desk tray,Office,East,1,349
+D0448,2025-08-15,Notebook,Stationery,East,3,149
+D0448,2025-08-15,Pen set,Stationery,East,3,199
+D0449,2025-08-16,USB cable,Electronics,South,4,249
+D0449,2025-08-16,Reading lamp,Lighting,South,3,899
+D0449,2025-08-16,Pen set,Stationery,South,3,199
+D0450,2025-08-16,Pen set,Stationery,South,2,199
+D0451,2025-08-17,Pen set,Stationery,North,3,199
+D0451,2025-08-17,Notebook,Stationery,North,4,149
+D0451,2025-08-17,USB cable,Electronics,North,2,249
+D0452,2025-08-17,Desk tray,Office,North,2,349
+D0452,2025-08-17,Notebook,Stationery,North,4,149
+D0453,2025-08-18,USB cable,Electronics,South,2,249
+D0453,2025-08-18,Pen set,Stationery,South,3,199
+D0454,2025-08-18,Reading lamp,Lighting,East,3,899
+D0455,2025-08-19,Notebook,Stationery,North,2,149
+D0455,2025-08-19,Book stand,Office,North,3,449
+D0455,2025-08-19,Pen set,Stationery,North,2,199
+D0456,2025-08-19,Reading lamp,Lighting,East,1,899
+D0457,2025-08-20,Pen set,Stationery,West,1,199
+D0458,2025-08-20,Notebook,Stationery,North,4,149
+D0459,2025-08-21,Notebook,Stationery,South,4,149
+D0460,2025-08-21,Desk tray,Office,East,2,349
+D0460,2025-08-21,USB cable,Electronics,East,1,249
+D0460,2025-08-21,Book stand,Office,East,2,449
+D0461,2025-08-22,USB cable,Electronics,East,4,249
+D0461,2025-08-22,Pen set,Stationery,East,4,199
+D0461,2025-08-22,Desk tray,Office,East,3,349
+D0462,2025-08-22,Book stand,Office,South,1,449
+D0463,2025-08-23,USB cable,Electronics,West,3,249
+D0463,2025-08-23,Reading lamp,Lighting,West,2,899
+D0464,2025-08-23,Book stand,Office,East,2,449
+D0464,2025-08-23,Notebook,Stationery,East,4,149
+D0465,2025-08-24,USB cable,Electronics,East,4,249
+D0465,2025-08-24,Book stand,Office,East,1,449
+D0465,2025-08-24,Pen set,Stationery,East,3,199
+D0466,2025-08-24,Pen set,Stationery,North,3,199
+D0466,2025-08-24,Book stand,Office,North,1,449
+D0467,2025-08-25,Pen set,Stationery,North,2,199
+D0467,2025-08-25,Notebook,Stationery,North,4,149
+D0468,2025-08-25,Pen set,Stationery,West,1,199
+D0468,2025-08-25,USB cable,Electronics,West,2,249
+D0468,2025-08-25,Desk tray,Office,West,3,349
+D0469,2025-08-26,Book stand,Office,South,3,449
+D0469,2025-08-26,USB cable,Electronics,South,2,249
+D0470,2025-08-26,Notebook,Stationery,South,4,149
+D0470,2025-08-26,Book stand,Office,South,4,449
+D0471,2025-08-27,Desk tray,Office,East,4,349
+D0471,2025-08-27,Notebook,Stationery,East,4,149
+D0472,2025-08-27,Pen set,Stationery,East,1,199
+D0473,2025-08-28,USB cable,Electronics,North,4,249
+D0474,2025-08-28,Notebook,Stationery,East,1,149
+D0475,2025-08-29,Notebook,Stationery,East,2,149
+D0475,2025-08-29,USB cable,Electronics,East,1,249
+D0476,2025-08-29,Notebook,Stationery,North,1,149
+D0476,2025-08-29,Desk tray,Office,North,4,349
+D0476,2025-08-29,Reading lamp,Lighting,North,4,899
+D0477,2025-08-30,USB cable,Electronics,East,2,249
+D0477,2025-08-30,Notebook,Stationery,East,4,149
+D0478,2025-08-30,Pen set,Stationery,South,2,199
+D0479,2025-08-31,Book stand,Office,South,2,449
+D0479,2025-08-31,Notebook,Stationery,South,1,149
+D0479,2025-08-31,Reading lamp,Lighting,South,4,899
+D0480,2025-08-31,USB cable,Electronics,North,1,249
+D0480,2025-08-31,Desk tray,Office,North,1,349
+D0481,2025-09-01,Notebook,Stationery,North,2,149
+D0481,2025-09-01,Desk tray,Office,North,3,349
+D0481,2025-09-01,Reading lamp,Lighting,North,1,899
+D0482,2025-09-01,USB cable,Electronics,East,4,249
+D0482,2025-09-01,Desk tray,Office,East,4,349
+D0482,2025-09-01,Reading lamp,Lighting,East,1,899
+D0483,2025-09-02,Reading lamp,Lighting,East,3,899
+D0483,2025-09-02,USB cable,Electronics,East,2,249
+D0484,2025-09-02,Pen set,Stationery,South,1,199
+D0485,2025-09-03,Book stand,Office,West,2,449
+D0485,2025-09-03,Reading lamp,Lighting,West,3,899
+D0486,2025-09-03,Desk tray,Office,South,4,349
+D0486,2025-09-03,Book stand,Office,South,3,449
+D0486,2025-09-03,Pen set,Stationery,South,3,199
+D0487,2025-09-04,Pen set,Stationery,East,3,199
+D0487,2025-09-04,Notebook,Stationery,East,3,149
+D0487,2025-09-04,Desk tray,Office,East,2,349
+D0488,2025-09-04,Desk tray,Office,West,4,349
+D0489,2025-09-05,Notebook,Stationery,South,2,149
+D0489,2025-09-05,USB cable,Electronics,South,2,249
+D0490,2025-09-05,Notebook,Stationery,West,4,149
+D0491,2025-09-06,Pen set,Stationery,East,4,199
+D0492,2025-09-06,Notebook,Stationery,West,3,149
+D0493,2025-09-07,Pen set,Stationery,South,2,199
+D0493,2025-09-07,Reading lamp,Lighting,South,4,899
+D0494,2025-09-07,Book stand,Office,South,4,449
+D0494,2025-09-07,Notebook,Stationery,South,1,149
+D0495,2025-09-08,USB cable,Electronics,South,2,249
+D0496,2025-09-08,USB cable,Electronics,East,1,249
+D0496,2025-09-08,Reading lamp,Lighting,East,2,899
+D0497,2025-09-09,Pen set,Stationery,North,3,199
+D0497,2025-09-09,Book stand,Office,North,3,449
+D0498,2025-09-09,Notebook,Stationery,West,3,149
+D0499,2025-09-10,Book stand,Office,South,4,449
+D0499,2025-09-10,Notebook,Stationery,South,2,149
+D0500,2025-09-10,Desk tray,Office,South,4,349
+D0500,2025-09-10,Reading lamp,Lighting,South,3,899
+D0500,2025-09-10,Pen set,Stationery,South,3,199
+D0501,2025-09-11,Book stand,Office,West,1,449
+D0502,2025-09-11,Pen set,Stationery,West,1,199
+D0502,2025-09-11,Desk tray,Office,West,2,349
+D0503,2025-09-12,Desk tray,Office,West,1,349
+D0503,2025-09-12,USB cable,Electronics,West,1,249
+D0503,2025-09-12,Pen set,Stationery,West,2,199
+D0504,2025-09-12,USB cable,Electronics,North,4,249
+D0504,2025-09-12,Notebook,Stationery,North,4,149
+D0505,2025-09-13,Notebook,Stationery,West,3,149
+D0505,2025-09-13,Pen set,Stationery,West,3,199
+D0506,2025-09-14,Reading lamp,Lighting,South,3,899
+D0507,2025-09-14,Book stand,Office,South,3,449
+D0507,2025-09-14,Pen set,Stationery,South,2,199
+D0508,2025-09-15,Reading lamp,Lighting,East,4,899
+D0508,2025-09-15,Book stand,Office,East,1,449
+D0508,2025-09-15,Pen set,Stationery,East,4,199
+D0509,2025-09-15,USB cable,Electronics,East,4,249
+D0509,2025-09-15,Pen set,Stationery,East,2,199
+D0510,2025-09-16,Desk tray,Office,North,2,349
+D0510,2025-09-16,Book stand,Office,North,3,449
+D0510,2025-09-16,Notebook,Stationery,North,3,149
+D0511,2025-09-16,Reading lamp,Lighting,South,1,899
+D0511,2025-09-16,Desk tray,Office,South,2,349
+D0512,2025-09-17,Desk tray,Office,South,1,349
+D0513,2025-09-17,Notebook,Stationery,North,2,149
+D0514,2025-09-18,USB cable,Electronics,East,4,249
+D0514,2025-09-18,Pen set,Stationery,East,2,199
+D0514,2025-09-18,Book stand,Office,East,4,449
+D0515,2025-09-18,Desk tray,Office,West,1,349
+D0515,2025-09-18,Reading lamp,Lighting,West,4,899
+D0516,2025-09-19,Book stand,Office,North,2,449
+D0516,2025-09-19,USB cable,Electronics,North,2,249
+D0517,2025-09-19,Book stand,Office,East,2,449
+D0517,2025-09-19,Notebook,Stationery,East,1,149
+D0517,2025-09-19,Reading lamp,Lighting,East,2,899
+D0518,2025-09-20,Desk tray,Office,North,3,349
+D0518,2025-09-20,Notebook,Stationery,North,1,149
+D0519,2025-09-20,Book stand,Office,West,1,449
+D0519,2025-09-20,Pen set,Stationery,West,3,199
+D0519,2025-09-20,USB cable,Electronics,West,1,249
+D0520,2025-09-21,Reading lamp,Lighting,West,3,899
+D0520,2025-09-21,Pen set,Stationery,West,3,199
+D0521,2025-09-21,Notebook,Stationery,East,1,149
+D0522,2025-09-22,Book stand,Office,South,1,449
+D0522,2025-09-22,Notebook,Stationery,South,3,149
+D0523,2025-09-22,Notebook,Stationery,East,4,149
+D0523,2025-09-22,Reading lamp,Lighting,East,1,899
+D0524,2025-09-23,USB cable,Electronics,North,1,249
+D0524,2025-09-23,Reading lamp,Lighting,North,1,899
+D0525,2025-09-23,USB cable,Electronics,North,3,249
+D0526,2025-09-24,Notebook,Stationery,South,1,149
+D0526,2025-09-24,Pen set,Stationery,South,1,199
+D0526,2025-09-24,Book stand,Office,South,2,449
+D0527,2025-09-24,Notebook,Stationery,West,4,149
+D0528,2025-09-25,Notebook,Stationery,West,4,149
+D0528,2025-09-25,Book stand,Office,West,3,449
+D0529,2025-09-25,Reading lamp,Lighting,East,3,899
+D0529,2025-09-25,Pen set,Stationery,East,3,199
+D0529,2025-09-25,USB cable,Electronics,East,1,249
+D0530,2025-09-26,Pen set,Stationery,North,4,199
+D0530,2025-09-26,Notebook,Stationery,North,2,149
+D0531,2025-09-26,Desk tray,Office,South,4,349
+D0531,2025-09-26,USB cable,Electronics,South,4,249
+D0531,2025-09-26,Reading lamp,Lighting,South,4,899
+D0532,2025-09-27,Reading lamp,Lighting,South,4,899
+D0532,2025-09-27,Desk tray,Office,South,2,349
+D0532,2025-09-27,USB cable,Electronics,South,1,249
+D0533,2025-09-27,Notebook,Stationery,East,1,149
+D0533,2025-09-27,Desk tray,Office,East,1,349
+D0533,2025-09-27,USB cable,Electronics,East,3,249
+D0534,2025-09-28,Book stand,Office,West,2,449
+D0534,2025-09-28,Pen set,Stationery,West,2,199
+D0534,2025-09-28,Notebook,Stationery,West,3,149
+D0535,2025-09-28,Reading lamp,Lighting,West,1,899
+D0536,2025-09-29,Desk tray,Office,East,3,349
+D0536,2025-09-29,USB cable,Electronics,East,3,249
+D0537,2025-09-29,Book stand,Office,West,1,449
+D0538,2025-09-30,Notebook,Stationery,North,4,149
+D0539,2025-09-30,Reading lamp,Lighting,South,2,899
+D0540,2025-10-01,Book stand,Office,South,3,449
+D0541,2025-10-01,Desk tray,Office,North,3,349
+D0542,2025-10-02,Book stand,Office,North,4,449
+D0542,2025-10-02,Pen set,Stationery,North,1,199
+D0543,2025-10-02,Pen set,Stationery,South,1,199
+D0544,2025-10-03,Book stand,Office,North,3,449
+D0544,2025-10-03,USB cable,Electronics,North,1,249
+D0545,2025-10-03,Pen set,Stationery,North,2,199
+D0545,2025-10-03,Desk tray,Office,North,3,349
+D0546,2025-10-04,Reading lamp,Lighting,East,3,899
+D0547,2025-10-04,Notebook,Stationery,South,1,149
+D0548,2025-10-05,Book stand,Office,East,3,449
+D0548,2025-10-05,Notebook,Stationery,East,1,149
+D0549,2025-10-05,Book stand,Office,East,1,449
+D0549,2025-10-05,Reading lamp,Lighting,East,2,899
+D0550,2025-10-06,USB cable,Electronics,North,1,249
+D0550,2025-10-06,Desk tray,Office,North,4,349
+D0551,2025-10-06,Pen set,Stationery,South,4,199
+D0551,2025-10-06,Notebook,Stationery,South,2,149
+D0552,2025-10-07,Reading lamp,Lighting,West,2,899
+D0552,2025-10-07,USB cable,Electronics,West,2,249
+D0553,2025-10-07,Pen set,Stationery,East,1,199
+D0553,2025-10-07,Desk tray,Office,East,3,349
+D0553,2025-10-07,Notebook,Stationery,East,2,149
+D0554,2025-10-08,USB cable,Electronics,North,3,249
+D0554,2025-10-08,Notebook,Stationery,North,3,149
+D0555,2025-10-08,Reading lamp,Lighting,North,3,899
+D0555,2025-10-08,Notebook,Stationery,North,4,149
+D0556,2025-10-09,Pen set,Stationery,South,2,199
+D0556,2025-10-09,USB cable,Electronics,South,2,249
+D0556,2025-10-09,Reading lamp,Lighting,South,2,899
+D0557,2025-10-09,Notebook,Stationery,West,1,149
+D0557,2025-10-09,Pen set,Stationery,West,2,199
+D0557,2025-10-09,Desk tray,Office,West,3,349
+D0558,2025-10-10,Reading lamp,Lighting,South,3,899
+D0558,2025-10-10,Desk tray,Office,South,1,349
+D0559,2025-10-10,USB cable,Electronics,South,4,249
+D0559,2025-10-10,Pen set,Stationery,South,3,199
+D0559,2025-10-10,Book stand,Office,South,3,449
+D0560,2025-10-11,Pen set,Stationery,East,4,199
+D0561,2025-10-11,Notebook,Stationery,South,1,149
+D0561,2025-10-11,Desk tray,Office,South,2,349
+D0561,2025-10-11,Pen set,Stationery,South,1,199
+D0562,2025-10-12,Reading lamp,Lighting,East,4,899
+D0563,2025-10-12,Book stand,Office,East,3,449
+D0563,2025-10-12,Notebook,Stationery,East,4,149
+D0564,2025-10-13,Book stand,Office,East,2,449
+D0564,2025-10-13,Notebook,Stationery,East,1,149
+D0564,2025-10-13,USB cable,Electronics,East,3,249
+D0565,2025-10-13,Notebook,Stationery,South,4,149
+D0565,2025-10-13,Book stand,Office,South,1,449
+D0566,2025-10-14,Pen set,Stationery,East,2,199
+D0566,2025-10-14,Notebook,Stationery,East,4,149
+D0566,2025-10-14,Reading lamp,Lighting,East,4,899
+D0567,2025-10-14,Desk tray,Office,East,4,349
+D0568,2025-10-15,Pen set,Stationery,East,3,199
+D0569,2025-10-15,Notebook,Stationery,East,4,149
+D0570,2025-10-16,USB cable,Electronics,South,1,249
+D0570,2025-10-16,Book stand,Office,South,4,449
+D0570,2025-10-16,Notebook,Stationery,South,3,149
+D0571,2025-10-16,Desk tray,Office,North,4,349
+D0571,2025-10-16,Pen set,Stationery,North,2,199
+D0572,2025-10-17,USB cable,Electronics,West,1,249
+D0573,2025-10-17,Book stand,Office,South,2,449
+D0573,2025-10-17,Desk tray,Office,South,3,349
+D0574,2025-10-18,Reading lamp,Lighting,West,2,899
+D0574,2025-10-18,Pen set,Stationery,West,3,199
+D0574,2025-10-18,USB cable,Electronics,West,3,249
+D0575,2025-10-18,Pen set,Stationery,West,2,199
+D0576,2025-10-19,Reading lamp,Lighting,North,3,899
+D0577,2025-10-20,Notebook,Stationery,East,1,149
+D0578,2025-10-20,Reading lamp,Lighting,West,3,899
+D0579,2025-10-21,Notebook,Stationery,North,2,149
+D0579,2025-10-21,Desk tray,Office,North,2,349
+D0580,2025-10-21,Reading lamp,Lighting,West,4,899
+D0580,2025-10-21,Notebook,Stationery,West,4,149
+D0580,2025-10-21,USB cable,Electronics,West,4,249
+D0581,2025-10-22,Notebook,Stationery,South,4,149
+D0582,2025-10-22,Desk tray,Office,West,3,349
+D0583,2025-10-23,Reading lamp,Lighting,West,1,899
+D0583,2025-10-23,Notebook,Stationery,West,1,149
+D0583,2025-10-23,Book stand,Office,West,4,449
+D0584,2025-10-23,Book stand,Office,South,4,449
+D0584,2025-10-23,Pen set,Stationery,South,2,199
+D0585,2025-10-24,Reading lamp,Lighting,East,4,899
+D0586,2025-10-24,Reading lamp,Lighting,South,1,899
+D0586,2025-10-24,Notebook,Stationery,South,3,149
+D0587,2025-10-25,Reading lamp,Lighting,West,1,899
+D0587,2025-10-25,Book stand,Office,West,4,449
+D0587,2025-10-25,Pen set,Stationery,West,1,199
+D0588,2025-10-25,Reading lamp,Lighting,East,1,899
+D0588,2025-10-25,USB cable,Electronics,East,4,249
+D0589,2025-10-26,Desk tray,Office,South,1,349
+D0589,2025-10-26,Reading lamp,Lighting,South,4,899
+D0589,2025-10-26,Pen set,Stationery,South,2,199
+D0590,2025-10-26,Reading lamp,Lighting,North,2,899
+D0591,2025-10-27,USB cable,Electronics,East,3,249
+D0591,2025-10-27,Pen set,Stationery,East,4,199
+D0592,2025-10-27,Notebook,Stationery,South,2,149
+D0592,2025-10-27,Reading lamp,Lighting,South,1,899
+D0593,2025-10-28,Book stand,Office,North,3,449
+D0593,2025-10-28,Reading lamp,Lighting,North,3,899
+D0593,2025-10-28,Notebook,Stationery,North,1,149
+D0594,2025-10-28,Pen set,Stationery,East,2,199
+D0594,2025-10-28,Book stand,Office,East,3,449
+D0595,2025-10-29,Book stand,Office,East,4,449
+D0595,2025-10-29,Notebook,Stationery,East,3,149
+D0596,2025-10-29,Notebook,Stationery,East,2,149
+D0597,2025-10-30,USB cable,Electronics,West,4,249
+D0597,2025-10-30,Pen set,Stationery,West,3,199
+D0597,2025-10-30,Reading lamp,Lighting,West,4,899
+D0598,2025-10-30,Pen set,Stationery,East,4,199
+D0599,2025-10-31,Reading lamp,Lighting,West,4,899
+D0600,2025-10-31,Desk tray,Office,North,4,349
+D0600,2025-10-31,Book stand,Office,North,2,449
+D0601,2025-11-01,Pen set,Stationery,South,3,199
+D0601,2025-11-01,Desk tray,Office,South,4,349
+D0601,2025-11-01,Reading lamp,Lighting,South,4,899
+D0602,2025-11-01,Book stand,Office,South,1,449
+D0602,2025-11-01,Pen set,Stationery,South,4,199
+D0602,2025-11-01,Reading lamp,Lighting,South,4,899
+D0603,2025-11-02,Reading lamp,Lighting,North,2,899
+D0604,2025-11-02,Notebook,Stationery,East,1,149
+D0605,2025-11-03,Pen set,Stationery,North,1,199
+D0606,2025-11-03,Pen set,Stationery,East,1,199
+D0606,2025-11-03,Notebook,Stationery,East,4,149
+D0607,2025-11-04,USB cable,Electronics,North,2,249
+D0607,2025-11-04,Book stand,Office,North,4,449
+D0607,2025-11-04,Pen set,Stationery,North,3,199
+D0608,2025-11-04,Notebook,Stationery,West,4,149
+D0608,2025-11-04,Reading lamp,Lighting,West,1,899
+D0608,2025-11-04,Book stand,Office,West,1,449
+D0609,2025-11-05,Desk tray,Office,West,1,349
+D0610,2025-11-05,Book stand,Office,East,4,449
+D0611,2025-11-06,USB cable,Electronics,East,2,249
+D0612,2025-11-06,Reading lamp,Lighting,West,1,899
+D0612,2025-11-06,USB cable,Electronics,West,1,249
+D0613,2025-11-07,Desk tray,Office,West,1,349
+D0613,2025-11-07,Book stand,Office,West,4,449
+D0614,2025-11-07,Notebook,Stationery,East,3,149
+D0614,2025-11-07,Book stand,Office,East,3,449
+D0614,2025-11-07,Reading lamp,Lighting,East,1,899
+D0615,2025-11-08,Desk tray,Office,West,3,349
+D0615,2025-11-08,Reading lamp,Lighting,West,4,899
+D0615,2025-11-08,Notebook,Stationery,West,3,149
+D0616,2025-11-08,Book stand,Office,West,3,449
+D0617,2025-11-09,Pen set,Stationery,North,2,199
+D0617,2025-11-09,Reading lamp,Lighting,North,4,899
+D0617,2025-11-09,Desk tray,Office,North,4,349
+D0618,2025-11-09,USB cable,Electronics,North,2,249
+D0618,2025-11-09,Desk tray,Office,North,4,349
+D0619,2025-11-10,USB cable,Electronics,East,1,249
+D0619,2025-11-10,Notebook,Stationery,East,3,149
+D0620,2025-11-10,Pen set,Stationery,South,2,199
+D0620,2025-11-10,Desk tray,Office,South,2,349
+D0620,2025-11-10,Reading lamp,Lighting,South,3,899
+D0621,2025-11-11,Desk tray,Office,West,3,349
+D0622,2025-11-11,Reading lamp,Lighting,East,4,899
+D0622,2025-11-11,Pen set,Stationery,East,2,199
+D0622,2025-11-11,USB cable,Electronics,East,3,249
+D0623,2025-11-12,Notebook,Stationery,South,4,149
+D0624,2025-11-12,Desk tray,Office,West,4,349
+D0625,2025-11-13,Book stand,Office,South,1,449
+D0625,2025-11-13,Notebook,Stationery,South,3,149
+D0626,2025-11-13,USB cable,Electronics,South,4,249
+D0626,2025-11-13,Reading lamp,Lighting,South,1,899
+D0627,2025-11-14,Book stand,Office,East,4,449
+D0628,2025-11-14,Pen set,Stationery,East,2,199
+D0628,2025-11-14,Reading lamp,Lighting,East,2,899
+D0629,2025-11-15,Reading lamp,Lighting,West,2,899
+D0629,2025-11-15,USB cable,Electronics,West,4,249
+D0630,2025-11-15,USB cable,Electronics,South,2,249
+D0630,2025-11-15,Reading lamp,Lighting,South,1,899
+D0630,2025-11-15,Book stand,Office,South,1,449
+D0631,2025-11-16,Notebook,Stationery,East,1,149
+D0631,2025-11-16,USB cable,Electronics,East,3,249
+D0632,2025-11-16,Notebook,Stationery,West,4,149
+D0633,2025-11-17,Reading lamp,Lighting,North,2,899
+D0634,2025-11-17,Desk tray,Office,West,1,349
+D0635,2025-11-18,Pen set,Stationery,West,3,199
+D0635,2025-11-18,Reading lamp,Lighting,West,2,899
+D0635,2025-11-18,Notebook,Stationery,West,2,149
+D0636,2025-11-18,Book stand,Office,South,4,449
+D0636,2025-11-18,Notebook,Stationery,South,2,149
+D0637,2025-11-19,Notebook,Stationery,West,4,149
+D0637,2025-11-19,Book stand,Office,West,4,449
+D0638,2025-11-19,USB cable,Electronics,East,2,249
+D0638,2025-11-19,Pen set,Stationery,East,3,199
+D0638,2025-11-19,Book stand,Office,East,2,449
+D0639,2025-11-20,Pen set,Stationery,West,3,199
+D0639,2025-11-20,Desk tray,Office,West,4,349
+D0640,2025-11-20,Reading lamp,Lighting,North,2,899
+D0640,2025-11-20,Pen set,Stationery,North,4,199
+D0641,2025-11-21,Reading lamp,Lighting,North,1,899
+D0641,2025-11-21,Book stand,Office,North,4,449
+D0641,2025-11-21,USB cable,Electronics,North,1,249
+D0642,2025-11-21,Notebook,Stationery,West,4,149
+D0643,2025-11-22,Book stand,Office,North,1,449
+D0643,2025-11-22,Desk tray,Office,North,1,349
+D0644,2025-11-22,Pen set,Stationery,South,3,199
+D0644,2025-11-22,Book stand,Office,South,1,449
+D0645,2025-11-23,Desk tray,Office,South,1,349
+D0645,2025-11-23,Notebook,Stationery,South,2,149
+D0645,2025-11-23,USB cable,Electronics,South,3,249
+D0646,2025-11-23,Reading lamp,Lighting,East,3,899
+D0646,2025-11-23,Pen set,Stationery,East,3,199
+D0646,2025-11-23,USB cable,Electronics,East,3,249
+D0647,2025-11-24,Desk tray,Office,South,4,349
+D0647,2025-11-24,Pen set,Stationery,South,3,199
+D0647,2025-11-24,Notebook,Stationery,South,2,149
+D0648,2025-11-24,Book stand,Office,West,4,449
+D0649,2025-11-25,Reading lamp,Lighting,West,3,899
+D0650,2025-11-26,Pen set,Stationery,East,1,199
+D0651,2025-11-26,Pen set,Stationery,West,1,199
+D0651,2025-11-26,Reading lamp,Lighting,West,3,899
+D0652,2025-11-27,Notebook,Stationery,North,2,149
+D0652,2025-11-27,Pen set,Stationery,North,4,199
+D0652,2025-11-27,USB cable,Electronics,North,3,249
+D0653,2025-11-27,Book stand,Office,East,3,449
+D0654,2025-11-28,Notebook,Stationery,South,3,149
+D0654,2025-11-28,Pen set,Stationery,South,3,199
+D0654,2025-11-28,USB cable,Electronics,South,2,249
+D0655,2025-11-28,Notebook,Stationery,East,4,149
+D0656,2025-11-29,Notebook,Stationery,East,1,149
+D0656,2025-11-29,Pen set,Stationery,East,1,199
+D0657,2025-11-29,Notebook,Stationery,East,1,149
+D0657,2025-11-29,Desk tray,Office,East,1,349
+D0657,2025-11-29,Book stand,Office,East,2,449
+D0658,2025-11-30,Desk tray,Office,East,3,349
+D0659,2025-11-30,Desk tray,Office,West,1,349
+D0660,2025-12-01,USB cable,Electronics,North,2,249
+D0661,2025-12-01,Notebook,Stationery,East,1,149
+D0662,2025-12-02,Book stand,Office,South,1,449
+D0662,2025-12-02,Desk tray,Office,South,3,349
+D0663,2025-12-02,Desk tray,Office,East,4,349
+D0663,2025-12-02,Reading lamp,Lighting,East,4,899
+D0663,2025-12-02,Book stand,Office,East,4,449
+D0664,2025-12-03,Reading lamp,Lighting,South,4,899
+D0664,2025-12-03,Desk tray,Office,South,2,349
+D0665,2025-12-03,Reading lamp,Lighting,West,4,899
+D0665,2025-12-03,Book stand,Office,West,2,449
+D0665,2025-12-03,USB cable,Electronics,West,1,249
+D0666,2025-12-04,Pen set,Stationery,North,3,199
+D0666,2025-12-04,Notebook,Stationery,North,4,149
+D0667,2025-12-04,Desk tray,Office,North,4,349
+D0668,2025-12-05,USB cable,Electronics,West,4,249
+D0668,2025-12-05,Desk tray,Office,West,3,349
+D0668,2025-12-05,Notebook,Stationery,West,2,149
+D0669,2025-12-05,Pen set,Stationery,West,4,199
+D0670,2025-12-06,Desk tray,Office,South,4,349
+D0670,2025-12-06,Book stand,Office,South,4,449
+D0670,2025-12-06,Reading lamp,Lighting,South,3,899
+D0671,2025-12-06,Book stand,Office,West,2,449
+D0671,2025-12-06,Reading lamp,Lighting,West,4,899
+D0672,2025-12-07,Notebook,Stationery,North,4,149
+D0672,2025-12-07,USB cable,Electronics,North,1,249
+D0672,2025-12-07,Reading lamp,Lighting,North,1,899
+D0673,2025-12-07,Notebook,Stationery,South,1,149
+D0673,2025-12-07,Pen set,Stationery,South,4,199
+D0674,2025-12-08,Pen set,Stationery,South,2,199
+D0674,2025-12-08,USB cable,Electronics,South,3,249
+D0675,2025-12-08,Pen set,Stationery,West,3,199
+D0676,2025-12-09,Notebook,Stationery,East,3,149
+D0677,2025-12-09,Pen set,Stationery,North,1,199
+D0677,2025-12-09,Notebook,Stationery,North,2,149
+D0678,2025-12-10,Book stand,Office,North,2,449
+D0678,2025-12-10,Pen set,Stationery,North,1,199
+D0678,2025-12-10,Notebook,Stationery,North,4,149
+D0679,2025-12-10,Pen set,Stationery,South,4,199
+D0679,2025-12-10,Reading lamp,Lighting,South,4,899
+D0680,2025-12-11,USB cable,Electronics,South,3,249
+D0681,2025-12-11,Book stand,Office,South,3,449
+D0681,2025-12-11,Reading lamp,Lighting,South,1,899
+D0681,2025-12-11,Desk tray,Office,South,2,349
+D0682,2025-12-12,USB cable,Electronics,East,2,249
+D0682,2025-12-12,Book stand,Office,East,1,449
+D0682,2025-12-12,Desk tray,Office,East,2,349
+D0683,2025-12-12,USB cable,Electronics,West,1,249
+D0684,2025-12-13,Reading lamp,Lighting,East,1,899
+D0685,2025-12-13,USB cable,Electronics,North,2,249
+D0685,2025-12-13,Book stand,Office,North,1,449
+D0685,2025-12-13,Reading lamp,Lighting,North,3,899
+D0686,2025-12-14,Reading lamp,Lighting,East,3,899
+D0686,2025-12-14,Pen set,Stationery,East,2,199
+D0687,2025-12-14,USB cable,Electronics,East,4,249
+D0687,2025-12-14,Book stand,Office,East,1,449
+D0688,2025-12-15,Notebook,Stationery,North,4,149
+D0688,2025-12-15,Desk tray,Office,North,3,349
+D0689,2025-12-15,Reading lamp,Lighting,South,2,899
+D0689,2025-12-15,Notebook,Stationery,South,2,149
+D0689,2025-12-15,Desk tray,Office,South,1,349
+D0690,2025-12-16,Pen set,Stationery,West,1,199
+D0690,2025-12-16,Desk tray,Office,West,4,349
+D0691,2025-12-16,Pen set,Stationery,North,1,199
+D0691,2025-12-16,Book stand,Office,North,3,449
+D0691,2025-12-16,Reading lamp,Lighting,North,4,899
+D0692,2025-12-17,USB cable,Electronics,North,1,249
+D0692,2025-12-17,Pen set,Stationery,North,2,199
+D0692,2025-12-17,Desk tray,Office,North,2,349
+D0693,2025-12-17,Notebook,Stationery,South,1,149
+D0694,2025-12-18,Pen set,Stationery,South,3,199
+D0695,2025-12-18,Desk tray,Office,East,3,349
+D0695,2025-12-18,USB cable,Electronics,East,3,249
+D0695,2025-12-18,Reading lamp,Lighting,East,1,899
+D0696,2025-12-19,Pen set,Stationery,East,1,199
+D0696,2025-12-19,USB cable,Electronics,East,3,249
+D0697,2025-12-19,Pen set,Stationery,South,1,199
+D0697,2025-12-19,Notebook,Stationery,South,4,149
+D0698,2025-12-20,Pen set,Stationery,East,1,199
+D0698,2025-12-20,Reading lamp,Lighting,East,4,899
+D0698,2025-12-20,USB cable,Electronics,East,4,249
+D0699,2025-12-20,Pen set,Stationery,West,4,199
+D0700,2025-12-21,Notebook,Stationery,South,2,149
+D0701,2025-12-21,Reading lamp,Lighting,North,1,899
+D0701,2025-12-21,USB cable,Electronics,North,3,249
+D0701,2025-12-21,Pen set,Stationery,North,4,199
+D0702,2025-12-22,Pen set,Stationery,East,2,199
+D0702,2025-12-22,Reading lamp,Lighting,East,2,899
+D0703,2025-12-22,Pen set,Stationery,South,4,199
+D0703,2025-12-22,Book stand,Office,South,2,449
+D0703,2025-12-22,Notebook,Stationery,South,1,149
+D0704,2025-12-23,Book stand,Office,South,3,449
+D0705,2025-12-23,Book stand,Office,East,2,449
+D0705,2025-12-23,Desk tray,Office,East,2,349
+D0705,2025-12-23,Reading lamp,Lighting,East,1,899
+D0706,2025-12-24,Pen set,Stationery,North,1,199
+D0707,2025-12-24,USB cable,Electronics,West,1,249
+D0707,2025-12-24,Reading lamp,Lighting,West,2,899
+D0707,2025-12-24,Desk tray,Office,West,4,349
+D0708,2025-12-25,Book stand,Office,South,2,449
+D0708,2025-12-25,Reading lamp,Lighting,South,2,899
+D0708,2025-12-25,Desk tray,Office,South,2,349
+D0709,2025-12-25,Desk tray,Office,South,1,349
+D0709,2025-12-25,Reading lamp,Lighting,South,4,899
+D0710,2025-12-26,USB cable,Electronics,West,4,249
+D0710,2025-12-26,Pen set,Stationery,West,4,199
+D0710,2025-12-26,Desk tray,Office,West,1,349
+D0711,2025-12-26,Book stand,Office,West,4,449
+D0711,2025-12-26,USB cable,Electronics,West,2,249
+D0711,2025-12-26,Reading lamp,Lighting,West,1,899
+D0712,2025-12-27,Reading lamp,Lighting,South,1,899
+D0712,2025-12-27,USB cable,Electronics,South,4,249
+D0713,2025-12-27,Pen set,Stationery,South,4,199
+D0713,2025-12-27,USB cable,Electronics,South,1,249
+D0713,2025-12-27,Notebook,Stationery,South,4,149
+D0714,2025-12-28,USB cable,Electronics,West,2,249
+D0715,2025-12-28,Book stand,Office,North,2,449
+D0716,2025-12-29,Desk tray,Office,East,2,349
+D0716,2025-12-29,Book stand,Office,East,3,449
+D0716,2025-12-29,Pen set,Stationery,East,1,199
+D0717,2025-12-29,Notebook,Stationery,North,3,149
+D0717,2025-12-29,Pen set,Stationery,North,3,199
+D0717,2025-12-29,Book stand,Office,North,1,449
+D0718,2025-12-30,Book stand,Office,North,3,449
+D0718,2025-12-30,Pen set,Stationery,North,2,199
+D0719,2025-12-30,Desk tray,Office,West,3,349
+D0720,2025-12-31,USB cable,Electronics,East,4,249

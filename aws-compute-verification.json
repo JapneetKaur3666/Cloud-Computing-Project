@@ -1,0 +1,37 @@
+﻿{
+    "region":  "ap-southeast-2",
+    "instance":  "i-0ca47944cb76c8687",
+    "url":  "http://54.252.185.113:8080",
+    "report":  {
+                   "category":  {
+                                    "Lighting":  180000,
+                                    "Stationery":  170000
+                                },
+                   "region":  {
+                                  "North":  125000,
+                                  "South":  75000,
+                                  "West":  150000
+                              },
+                   "month":  {
+                                 "2026-01":  125000,
+                                 "2026-02":  135000,
+                                 "2026-03":  90000
+                             },
+                   "product":  {
+                                   "Desk lamp":  2,
+                                   "Notebook":  9,
+                                   "Pen":  7
+                               },
+                   "frequency":  {
+                                     "2026-01":  2,
+                                     "2026-02":  2,
+                                     "2026-03":  2
+                                 },
+                   "orders":  6,
+                   "revenue":  350000,
+                   "dataset":  "orders.csv",
+                   "run":  "31a8200392cd04588d776f4a15102816dde8983263070a10fb765cc65e6518c0",
+                   "processed":  "2026-12-03T05:12:37.089485+00:00"
+               },
+    "stack":  "retail-ledger-compute"
+}

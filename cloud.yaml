@@ -1,0 +1,64 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Retail Ledger single EC2 lab with private S3 and DynamoDB
+Parameters:
+  KeyName: {Type: 'AWS::EC2::KeyPair::KeyName'}
+  YourIP: {Type: String, Description: Your public IPv4 address followed by /32}
+  Subnet: {Type: 'AWS::EC2::Subnet::Id', Description: Public subnet with internet gateway}
+  Vpc: {Type: 'AWS::EC2::VPC::Id'}
+  Image: {Type: 'AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>', Default: /aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64}
+Resources:
+  Raw:
+    Type: AWS::S3::Bucket
+    Properties:
+      PublicAccessBlockConfiguration: {BlockPublicAcls: true, BlockPublicPolicy: true, IgnorePublicAcls: true, RestrictPublicBuckets: true}
+  Reports:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions: [{AttributeName: id, AttributeType: S}]
+      KeySchema: [{AttributeName: id, KeyType: HASH}]
+  Role:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement: [{Effect: Allow, Principal: {Service: ec2.amazonaws.com}, Action: 'sts:AssumeRole'}]
+      Policies:
+        - PolicyName: RetailAccess
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: ['s3:GetObject','s3:PutObject']
+                Resource: !Sub '${Raw.Arn}/raw/*'
+              - Effect: Allow
+                Action: ['dynamodb:GetItem','dynamodb:PutItem','dynamodb:Scan']
+                Resource: !GetAtt Reports.Arn
+  Profile:
+    Type: AWS::IAM::InstanceProfile
+    Properties: {Roles: [!Ref Role]}
+  Firewall:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: SSH from operator only
+      VpcId: !Ref Vpc
+      SecurityGroupIngress: [{IpProtocol: tcp, FromPort: 22, ToPort: 22, CidrIp: !Ref YourIP}]
+  Host:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: !Ref Image
+      InstanceType: t3.large
+      KeyName: !Ref KeyName
+      IamInstanceProfile: !Ref Profile
+      NetworkInterfaces:
+        - DeviceIndex: '0'
+          AssociatePublicIpAddress: true
+          GroupSet: [!Ref Firewall]
+          SubnetId: !Ref Subnet
+      UserData:
+        Fn::Base64: !Sub |
+          #!/bin/bash
+          echo 'export BUCKET=${Raw} TABLE=${Reports} AWS_DEFAULT_REGION=${AWS::Region}' > /etc/profile.d/retail.sh
+Outputs:
+  HostAddress: {Value: !GetAtt Host.PublicIp}
+  RawBucket: {Value: !Ref Raw}

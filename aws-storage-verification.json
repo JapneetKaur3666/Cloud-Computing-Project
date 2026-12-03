@@ -1,0 +1,46 @@
+{
+  "region": "ap-southeast-2",
+  "stack": "retail-ledger-storage",
+  "status": "CREATE_COMPLETE",
+  "bucket": "retail-ledger-storage-raw-wurndtmztaob",
+  "table": "retail-ledger-storage-Reports-WPNAW1WCIQ0H",
+  "public_access_block": {
+    "BlockPublicAcls": true,
+    "IgnorePublicAcls": true,
+    "BlockPublicPolicy": true,
+    "RestrictPublicBuckets": true
+  },
+  "object_key": "raw/31a8200392cd04588d776f4a15102816dde8983263070a10fb765cc65e6518c0.csv",
+  "report": {
+    "month": {
+      "2026-01": 125000,
+      "2026-02": 135000,
+      "2026-03": 90000
+    },
+    "category": {
+      "Lighting": 180000,
+      "Stationery": 170000
+    },
+    "region": {
+      "North": 125000,
+      "South": 75000,
+      "West": 150000
+    },
+    "product": {
+      "Desk lamp": 2,
+      "Notebook": 9,
+      "Pen": 7
+    },
+    "frequency": {
+      "2026-01": 2,
+      "2026-02": 2,
+      "2026-03": 2
+    },
+    "orders": 6,
+    "revenue": 350000,
+    "dataset": "orders.csv",
+    "run": "31a8200392cd04588d776f4a15102816dde8983263070a10fb765cc65e6518c0",
+    "processed": "2026-12-02T10:00:13.012706+00:00"
+  },
+  "computation": "local Python mapper and reducer using input read back from S3"
+}

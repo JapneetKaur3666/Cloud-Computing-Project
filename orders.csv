@@ -1,0 +1,8 @@
+order_id,date,product,category,region,quantity,unit_price
+A01,2026-01-11,Notebook,Stationery,North,2,150
+A01,2026-01-11,Pen,Stationery,North,1,50
+A02,2026-01-14,Desk lamp,Lighting,West,1,900
+A03,2026-02-03,Notebook,Stationery,South,3,150
+A04,2026-02-19,Desk lamp,Lighting,North,1,900
+A05,2026-03-10,Notebook,Stationery,West,4,150
+A06,2026-03-18,Pen,Stationery,South,6,50

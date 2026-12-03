@@ -1,0 +1,76 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Retail Ledger single EC2 lab with private S3 and DynamoDB
+Parameters:
+  YourIP: {Type: String, Description: Your public IPv4 address followed by /32}
+  Subnet: {Type: 'AWS::EC2::Subnet::Id', Description: Public subnet with internet gateway}
+  Vpc: {Type: 'AWS::EC2::VPC::Id'}
+  Image: {Type: 'AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>', Default: /aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64}
+Resources:
+  Role:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement: [{Effect: Allow, Principal: {Service: ec2.amazonaws.com}, Action: 'sts:AssumeRole'}]
+      Policies:
+        - PolicyName: RetailAccess
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: ['s3:GetObject','s3:PutObject']
+                Resource: !Sub 'arn:aws:s3:::retail-ledger-storage-raw-wurndtmztaob/raw/*'
+              - Effect: Allow
+                Action: ['dynamodb:GetItem','dynamodb:PutItem','dynamodb:Scan']
+                Resource: !Sub 'arn:aws:dynamodb:${AWS::Region}:${AWS::AccountId}:table/retail-ledger-storage-Reports-WPNAW1WCIQ0H'
+  Profile:
+    Type: AWS::IAM::InstanceProfile
+    Properties: {Roles: [!Ref Role]}
+  Firewall:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: SSH from operator only
+      VpcId: !Ref Vpc
+      SecurityGroupIngress: [{IpProtocol: tcp, FromPort: 8080, ToPort: 8080, CidrIp: !Ref YourIP}]
+  Host:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: !Ref Image
+      InstanceType: m7i-flex.large
+      MetadataOptions: {HttpTokens: required}
+      BlockDeviceMappings: [{DeviceName: /dev/xvda, Ebs: {VolumeSize: 24, VolumeType: gp3, Encrypted: true, DeleteOnTermination: true}}]
+      IamInstanceProfile: !Ref Profile
+      NetworkInterfaces:
+        - DeviceIndex: '0'
+          AssociatePublicIpAddress: true
+          GroupSet: [!Ref Firewall]
+          SubnetId: !Ref Subnet
+      UserData:
+        Fn::Base64: |
+          #!/bin/bash
+          set -eu
+          exec > >(tee -a /var/log/retail-ledger.log /dev/console) 2>&1
+          trap 'echo RETAIL_BOOT_FAILED_LINE_$LINENO' ERR
+          mkdir -p /home/ec2-user/RetailLedger
+          cd /home/ec2-user/RetailLedger
+          echo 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 | base64 -d | tar xz
+          chown -R ec2-user:ec2-user .
+          echo 'export BUCKET=retail-ledger-storage-raw-wurndtmztaob TABLE=retail-ledger-storage-Reports-WPNAW1WCIQ0H AWS_DEFAULT_REGION=ap-southeast-2' > /etc/profile.d/retail.sh
+          sudo -iu ec2-user bash /home/ec2-user/RetailLedger/setup.sh
+          cat > /etc/systemd/system/retail-ledger.service <<'UNIT'
+          [Unit]
+          After=network-online.target
+          [Service]
+          User=ec2-user
+          WorkingDirectory=/home/ec2-user/RetailLedger
+          Environment=HOST=0.0.0.0
+          ExecStart=/bin/bash -c 'source ~/retail-env.sh && exec python app.py'
+          Restart=on-failure
+          [Install]
+          WantedBy=multi-user.target
+          UNIT
+          systemctl daemon-reload
+          systemctl enable --now retail-ledger
+          echo RETAIL_APP_STARTED
+Outputs:
+  HostAddress: {Value: !GetAtt Host.PublicIp}
